@@ -1,0 +1,200 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% HEADER                                  %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[a4paper,12pt,oneside]{article}
+
+\usepackage[english]{babel} % für die deutsche Sprache
+\usepackage{caption} % Für schönere Bildunterschriften
+\usepackage[T1]{fontenc} % Schriftkodierung (Für Sonderzeichen u.a.)
+\usepackage[utf8]{inputenc} % Für die direkte Eingabe von Umlauten im Editor u.a.
+\usepackage{fancyhdr} % Für Kopf- und Fußzeilen
+
+% Serifen-Schriften:
+\usepackage{lmodern} % Schriftart "Latin Modern"
+
+\usepackage[left=3cm,right=2cm,top=1.5cm,bottom=1cm,textheight=245mm,textwidth=160mm,includeheadfoot,headsep=1cm,footskip=1cm,headheight=14.599pt]{geometry} % Einrichtung der Seite
+
+\usepackage{graphicx} % Zum Laden von Graphiken
+\graphicspath{{sources/}}
+
+\usepackage{epstopdf}
+
+% Pakete für Tabellen
+\usepackage{tabularx} % Einfache Tabellen
+\usepackage{longtable} % Tabellen als Gleitobjekte (für die Aufteilung bei langen
+%Tabellen über mehrere Seiten)
+\usepackage{multirow} % Für das Verbinden von Zeilen innerhalb einer Tabelle mit
+% \multirow{anzahl}{*}{Text}
+
+% (Zusatz-)Pakete für Formeln
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{amsfonts}
+
+\usepackage{setspace} % Paket zum Setzen des Zeilenabstandes
+\onehalfspacing % Zeilenabstand auf 1,5-zeilig setzen
+
+% Das Paket "biblatex" für autom.
+% Literaturverzeichnisse:
+\usepackage{csquotes} % Für sprachangepasste Anführungszeichen
+
+\usepackage[block=ragged,backend=bibtex,style=ieee]{biblatex}
+
+\addbibresource{bib/literature.bib}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%                         DOKUMENT                                   %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\begin{document}
+% Unbeschriftetes Vorblatt (Leere Seite) für Druck
+\pagestyle{empty} % Seite ohne Kopf- und Fußzeilen
+\newpage % Neue Seite für Druck
+%\input{chapters/leereSeite}
+\newpage
+
+% Deckblatt
+\pagestyle{empty}
+\begin{titlepage}
+%\input{chapters/titlepage_german}
+\input{chapters/titlepage_en}
+\newpage
+
+%\renewcommand{\abstractname}{Abstract}
+\begin{abstract}
+\input{chapters/abstract}
+\end{abstract}
+
+\newpage
+
+% Inhaltsverzeichnis
+\tableofcontents
+
+\newpage
+\pagestyle{fancy} % Kopf- und Fußzeilen aktivieren (=> Paket "fancyhdr")
+
+% Abbildungsverzeichnis
+% INFO: Abbildung einbinden (Beispiel):
+%  \begin{figure}[h!]
+%    \centering
+%    \includegraphics[scale=1.00]{Pfad zum Bild}\\
+%    \caption{Bildunterschrift}
+%    \label{Marke zum Referenzieren auf die Abbildung}
+%  \end{figure}
+
+%\renewcommand{\listfigurename}{} % Name des Abbildungsverzeichnisses ändern
+
+
+
+
+
+% Tabellenverzeichnis
+%\addcontentsline{toc}{section}{Tabellenverzeichnis}
+%\listoftables
+
+% INFO: Querverweise auf Gliederungselemente, Abbildungen
+%       & Tabellen setzen:
+%
+% Voraussetzung: Gesetzte Referenzmarke mit dem Befehl: \label{marke}
+%
+% Referenzierung erfolgt dann mittels dem Befehl:
+% \ref{marke}
+
+\section{Introduction and Problem Description}\label{chap_intro}
+\input{chapters/introduction}
+
+
+\newpage
+\section{Theory}\label{chap_theory}
+In this chapter background information and theory on the relevant topics of the project will be provided. Beginning with an overview of the applications and histofy of VR in medicine. Later chapters will inform about the fundamental techniques used.
+
+\subsection{Virtual Reality in Medicine}\label{subsec_medical_vr}
+%Section about audiogrametry
+\input{chapters/vr_medicine}
+
+\subsection{Audiometry and Audiograms}\label{subsec_audiometry}
+%Section about audiogrametry
+\input{chapters/audiometry}
+
+\subsection{Technical Requirements}\label{subsec_tec}
+%Section about head mounted displays
+\input{chapters/tec}
+
+\subsection{Virtual Reality Environment}\label{subsec_vr}
+%Section about virtual acoustical environments
+\input{chapters/vae}
+
+
+
+
+
+
+\section{Main Work}
+\subsection{Hardware Setup and Calibration}\label{chap:setup}
+
+\subsection{Software Implementation}\label{chap:implementation}
+%Section about stuff
+%\input{chapters/}
+\subsection{Measurements and Listening Studies}\label{chap:listeningexperiments}
+%Section about stuff
+%\input{chapters/}
+
+\section{Evalution}
+
+\section{Conclusion}
+
+% Literaturverzeichnis
+% INFO: Referenzieren auf das Literaturverzeichnis:
+%
+% Befehl: \cite{refmarke}
+%
+% "refmarke" ist die Angabe in den geschweiften Klammern bei
+% \bibitem[]{refmarke}.
+\newpage
+\thispagestyle{empty}
+
+
+\printbibliography
+\addcontentsline{toc}{section}{References}
+\newpage
+
+\listoffigures
+\addcontentsline{toc}{section}{List of Figures}
+\newpage
+
+\listoftables
+\addcontentsline{toc}{section}{List of Tables}
+\newpage
+
+%Anhang
+\setcounter{section}{0} % Nummerierung der Gliederungsebene "section" auf 0 setzen
+\renewcommand*\thesection{\Alph{section}} % Nummerierungsart für die Gliederungsebene "section"
+% auf Großbuchstaben setzen
+\section{Appendix}\label{appendix}
+
+
+\newpage
+
+% Erklärung über die selbständige Abfassung der Arbeit
+\pagestyle{empty}
+\section*{Erklärung über die selbständige\\Abfassung der Arbeit} % \section*{...}: das *-Symbol erlaubt, dass dieser
+% Gliederungspunkt nicht ins Inhaltsverzeichnis aufgenommen wird
+%\addcontentsline{toc}{section}{Erklärung über die selbständige Abfassung der Arbeit}
+Ich versichere, die von mir vorgelegte Arbeit selbständig verfasst zu haben.
+Alle Stellen, die wörtlich oder sinngemäß aus veröffentlichten oder nicht veröffentlichten Arbeiten anderer entnommen sind,
+habe ich als entnommen kenntlich gemacht.\\
+Sämtliche Quellen und Hilfsmittel, die ich für die Arbeit benutzt habe, sind
+angegeben. Die Arbeit hat mit gleichem Inhalt bzw. in wesentlichen Teilen noch keiner anderen Prüfungsbehörde vorgelegen.\\
+\begin{tabular}{cp{7cm}}
+& \\
+& \\ \hline
+\small (Ort, Datum, Unterschrift) & \normalsize \\
+\end{tabular}
+
+
+
+\newpage
+% Unbeschriftetes Abschlussblatt (Leere Seite)
+\thispagestyle{empty}
+\input{chapters/leereSeite}
+
+\end{document}
