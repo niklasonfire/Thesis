@@ -74,16 +74,14 @@
 
 \newpage
 \pagestyle{fancy} % Kopf- und Fußzeilen aktivieren (=> Paket "fancyhdr")
-
-% Abbildungsverzeichnis
-% INFO: Abbildung einbinden (Beispiel):
-%  \begin{figure}[h!]
-%    \centering
-%    \includegraphics[scale=1.00]{Pfad zum Bild}\\
-%    \caption{Bildunterschrift}
-%    \label{Marke zum Referenzieren auf die Abbildung}
-%  \end{figure}
-
+\newcommand{\image}[2]{
+ \begin{figure}[ht!]
+   \centering
+   \includegraphics[width=0.7\textwidth]{#1}\\
+   \caption{#2}
+   \label{figure:#1}
+ \end{figure}
+}
 %\renewcommand{\listfigurename}{} % Name des Abbildungsverzeichnisses ändern
 
 
