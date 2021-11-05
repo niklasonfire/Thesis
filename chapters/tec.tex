@@ -1,7 +1,29 @@
 % !TEX root = ../main.tex
+Devices used for audiometric test have to meet certain criteria which are standardized by IEC 60645-1 and ISO 389 or ANSI S3.6. IEC 60645 divides audiometers into classes, depending on their use cases. Class 3 devices are used for simple diagnostic tasks and class 4 devices are for so called screening tests. Screening tests do not test for a hearing threshold curve but for general ability to hear sounds of a certain level. The result is a boolean answer if the patient is able to hear below the threshold or not. It is used for example to evaluate if schoolchildren are able to hear and follow conversations. A combination of these two classes seem to fit best to this project, but still might deviate from the minimum requirements.
+
+For pure tone stimuli a minimum level of at least \qty{-10}{\dB\of{HL}} should be possible. For variable-frequency audiometers the frequency tolerance is \qty{+-5}{\percent}. Table \ref{table:thd} shows the total harmonic distortion (THD) for the use with insert and circumaural earphones. The system must be calibrated according to ISO 389, so that the hearing level of zero \unit{\dB} matches with the level at a given frequency on the standard curve of normal hearing thresholds. The adjusted sound pressure level at the ear must not deviate more than \qty{+-3}{\dB} up to \qty{4}{\kilo\hertz} and no more than \qty{+-5}{\dB} up to \qty{16}{\kilo\hertz}.
+
+The interaction instrument for the participant has to provide a silent and easily understandable way to communicate, that the participant hears the tone or not.
+
+\begin{table}[]
+\centering
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Frequency Range & in \unit{\hertz} & \numrange{125}{200} & \numrange{250}{400} & \numrange{500}{8000} \\ \midrule
+Hearing Level & in \unit{\dB} & 75 & 90 & 110 \\
+Total Harmonic Distortion & in \unit{\percent} & \num{2.5} & \num{2.5} & \num{2.5} \\ \bottomrule\cite{MiniDSPEARS}
+\end{tabular}
+\caption{THD according to IEC 60645 for audiometric devices class 3 and 4.}
+\label{table:thd}
+\end{table}
+
+The used system in this project will be measured using a calibrated headphone test fixture by the company miniDSP \cite{MiniDSPEARS}. It is capable of measuring supra, circumaural and insert headphones and produce a calibration file.
 
 
 \subsubsection{HMD Devices}
+Since around 2017 there are several consumer devices available, with numbers growing every year. Apart from resolution of the screens, accuracy of head tracking, field of view and comfort a major difference is if it is a cable-bound device or a mobile one. Some VR headsets need an external device for computation, they usually require a cable-connection between the HMD and a computer or console. Other devices are equipped with sufficient computational power so that they can be used as stand alone devices. For medical applications, especially audiological ones, the audio quality is crucial. The headset should provide the possibility to use external headphones. Unfortunately no manufacturer states technical specifications of the used audio hardware.
 
 
-\subsubsection{Headphones}
+\subsubsection{Earphones}
+
+For traditional audiometry several types of earphones are in use. Circumaural headphones, which enclose the pinna completely, supra-aural headphones, which sit on top of the pinna and insert earphones can be found. They have different pros and cons, insert and circumaural headphones for example benefit from a higher sound insulation, which in return means the surrounding noise level can be higher. One thing to be careful about is the positioning of the earphones. A slight offset from the centre of the ear leads to a changed transfer function. This would result in wrong levels at specific frequencies and the thresholds would not represent the right levels.
