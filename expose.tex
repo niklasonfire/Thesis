@@ -1,0 +1,97 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% HEADER                                  %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\documentclass[a4paper,12pt,oneside]{article}
+
+\usepackage[english]{babel} % für die deutsche Sprache
+\usepackage{caption} % Für schönere Bildunterschriften
+\usepackage[T1]{fontenc} % Schriftkodierung (Für Sonderzeichen u.a.)
+\usepackage[utf8]{inputenc} % Für die direkte Eingabe von Umlauten im Editor u.a.
+\usepackage{fancyhdr} % Für Kopf- und Fußzeilen
+
+% Serifen-Schriften:
+\usepackage{lmodern} % Schriftart "Latin Modern"
+\usepackage{booktabs}
+\usepackage[left=3cm,right=2cm,top=1.5cm,bottom=1cm,includeheadfoot,headsep=1cm,footskip=1cm,textheight=245mm,textwidth=160mm,headheight=14.599pt, heightrounded,]{geometry} % Einrichtung der Seite
+
+\usepackage{graphicx} % Zum Laden von Graphiken
+\graphicspath{{sources/}}
+
+\usepackage{epstopdf}
+
+% Pakete für Tabellen
+\usepackage{tabularx} % Einfache Tabellen
+\usepackage{longtable} % Tabellen als Gleitobjekte (für die Aufteilung bei langen
+%Tabellen über mehrere Seiten)
+\usepackage{multirow} % Für das Verbinden von Zeilen innerhalb einer Tabelle mit
+% \multirow{anzahl}{*}{Text}
+
+% (Zusatz-)Pakete für Formeln
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{amsfonts}
+% Paket zur Nutzung von Zahlen und SI-Einheiten
+\usepackage{siunitx}
+\sisetup{locale = UK}
+
+\usepackage{setspace} % Paket zum Setzen des Zeilenabstandes
+\onehalfspacing % Zeilenabstand auf 1,5-zeilig setzen
+
+% Das Paket "biblatex" für autom.
+% Literaturverzeichnisse:
+\usepackage{csquotes} % Für sprachangepasste Anführungszeichen
+
+\usepackage[block=ragged,backend=bibtex,style=ieee]{biblatex}
+
+\addbibresource{bib/literature.bib}
+
+
+\begin{document}
+% Unbeschriftetes Vorblatt (Leere Seite) für Druck
+\pagestyle{empty} % Seite ohne Kopf- und Fußzeilen
+\newpage % Neue Seite für Druck
+%\input{chapters/leereSeite}
+\newpage
+
+% Deckblatt
+\pagestyle{empty}
+
+\input{titlepage_expose}
+\newpage
+\input{leereSeite}
+\newpage
+\flushleft
+\section{Introduction}
+
+Even when virtual reality (VR) was not accessible to the public and not yet commercialised, it was already used in medical applications. It was proposed that, with advantages in technology and computing power, the use of VR in medicine will have new applications and and VR as a tool will develop. Now that head mounted displays (HMD) have become affordable and offer better technical properties, the proposals seemed to be correct. In the beginnings, addressing auditory senses did not play a big role, but with disease treatment and therapeutic applications, the sense of hearing becomes far more important. Today, audiologists see a big opportunity in using VR for several applications \cite{murphyVirtualReality2017}. Although VR seems to be very powerful, it should always be considered an additional tool in therapies and rehabilitation. The creation of high quality content is more critical than the development of technical features \cite{delzellVirtualReality,szekelyVirtualReality1999,kernAudioVREffects2020}.
+
+
+\section{State of the Art and Research}
+VR in medical applications is rapidly evolving, since devices have become cheaper and widely available in the last few years. While, in the beginnings it was only used to plan and train surgeries, it now has become a growing tool for disease treatment.
+Research, shows how significant the combination of visual and auditory cues is, when it comes to audiological tasks like speech recognition or target localization. Furthermore, to prevent distraction unisensory methods can be extended by immersive multisensory elements, without the loss of control provided by unisensory methods \cite{seolFeasibilityVirtualReality2021,steckerUsingVirtual2019}.
+
+
+Several hearing test applications for consumer products like smartphones or computers have been developed over last years. Studies find, that these self-administered hearing tests, can produce results close to ones that where conducted with an audiologist \cite{whittonValidationSelfAdministered2016}.
+While there are several smartphone applications available, no implementations in VR can be found.
+
+\section{Project Goal}
+The goal of this project is the implementation of a pure-tone air conduction threshold hearing test in a VR environment. A proven algorithm for automated pure-tone audiometry will be used. The participants will be wearing headphones and they can indicate the auditory event by pressing buttons on the VR controllers. By repeating this process at several tones and both ears an audiogram will be generated.
+
+Standards and guidelines for pure-tone threshold hearing tests, several aspects have to be considered.
+
+The electroacoustic properties of the HMD device, as well as the used headphones have to be examined and a calibration of the system can be realised with a calibrated headphone test fixture \cite{MiniDSPEARS}.
+
+\section{Methodology}
+
+
+The test procedure itself, will be as close to proven automated implementations of pure-tone threshold audiometry.
+
+The finished implementation should be tested with several subjects, to evaluate the reliability and convenience of the pure-tone threshold audiometry implementation. With successful results, this hearing test could be part of an VR application suite offering a range of medical tools.
+
+The implementation itself can be used in future projects focusing on medical applications, realised in VR.
+
+\section{Time Schedule}
+
+\printbibliography
+
+\end{document}
