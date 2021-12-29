@@ -45,6 +45,14 @@
 
 \addbibresource{bib/literature.bib}
 
+\newcommand{\image}[2]{
+ \begin{figure}[ht!]
+   \centering
+   \includegraphics[width=0.7\textwidth]{#1}\\
+   \caption{#2}
+   \label{figure:#1}
+ \end{figure}
+}
 
 \begin{document}
 % Unbeschriftetes Vorblatt (Leere Seite) für Druck
@@ -58,40 +66,57 @@
 
 \input{titlepage_expose}
 \newpage
-\input{leereSeite}
+
+\tableofcontents
 \newpage
+\pagestyle{fancy}
 \flushleft
+
 \section{Introduction}
 
 Even when virtual reality (VR) was not accessible to the public and not yet commercialised, it was already used in medical applications. It was proposed that, with advantages in technology and computing power, the use of VR in medicine will have new applications and and VR as a tool will develop. Now that head mounted displays (HMD) have become affordable and offer better technical properties, the proposals seemed to be correct. In the beginnings, addressing auditory senses did not play a big role, but with disease treatment and therapeutic applications, the sense of hearing becomes far more important. Today, audiologists see a big opportunity in using VR for several applications \cite{murphyVirtualReality2017}. Although VR seems to be very powerful, it should always be considered an additional tool in therapies and rehabilitation. The creation of high quality content is more critical than the development of technical features \cite{delzellVirtualReality,szekelyVirtualReality1999,kernAudioVREffects2020}.
 
 
 \section{State of the Art and Research}
-VR in medical applications is rapidly evolving, since devices have become cheaper and widely available in the last few years. While, in the beginnings it was only used to plan and train surgeries, it now has become a growing tool for disease treatment.
-Research, shows how significant the combination of visual and auditory cues is, when it comes to audiological tasks like speech recognition or target localization. Furthermore, to prevent distraction unisensory methods can be extended by immersive multisensory elements, without the loss of control provided by unisensory methods \cite{seolFeasibilityVirtualReality2021,steckerUsingVirtual2019}.
+VR in medical applications is rapidly evolving, since devices have become cheaper and widely available in the last few years. While, in the beginnings it was only used to plan and train surgeries, it now has become a growing tool for disease treatment \cite{rosenVirtualReality1996a}.
+Studies working with VR and audiology, show how significant the combination of visual and auditory cues is, when it comes to audiological tasks like speech recognition or target localization. Furthermore, to prevent distraction unisensory methods can be extended by immersive multisensory elements, without the loss of control provided by unisensory methods \cite{seolFeasibilityVirtualReality2021,steckerUsingVirtual2019}.
 
+Pure-tone threshold audiometry is a well established procedure for the determination of the auditory sensitivity. It is a subjective method, as it requires the participants perception of a sound, rather than an objective measurement where the brain activity is measured. There are two types of conduction methods, bone-conduction and an air-conduction. While bone-conduction audiometry is done with vibrating transducers placed on the forehead or the mastoid of the ear, air-conduction is done with headphones. The procedure of the two methods is the same, but with bone-conduction the outer and middle ear are not part of the propagation path and thus only the inner ear and sensorineural components are measured. By comparing the outcome of both methods it is possible to narrow the cause of the problem, if one exists.
+In general, the procedure presents pure tone stimuli with varying levels to the participants. As soon as they perceive a sound, they give a signal and thus this is their hearing threshold at the given frequency. \\
+The thresholds for both ears and all frequencies can be written into a plot, called audiogram. It is a standardized graph, with frequency on the horizontal axis and the hearing level in \unit{\dB\of{HL}}, which is calibrated on the hearing threshold defined in DIN ISO 389-7 \cite{ISO3897}, on the vertical axis. The procedure for pure-tone threshold audiometry is standardized in DIN EN ISO 8253 \cite{dkeAkustikAudiometrische2010}.
 
 Several hearing test applications for consumer products like smartphones or computers have been developed over last years. Studies find, that these self-administered hearing tests, can produce results close to ones that where conducted with an audiologist \cite{whittonValidationSelfAdministered2016}.
-While there are several smartphone applications available, no implementations in VR can be found.
+While there are smartphone applications available, no implementations in VR can be found.
+
 
 \section{Project Goal}
-The goal of this project is the implementation of a pure-tone air conduction threshold hearing test in a VR environment. A proven algorithm for automated pure-tone audiometry will be used. The participants will be wearing headphones and they can indicate the auditory event by pressing buttons on the VR controllers. By repeating this process at several tones and both ears an audiogram will be generated.
 
-Standards and guidelines for pure-tone threshold hearing tests, several aspects have to be considered.
+The goal of this project is the implementation of a pure-tone air conduction threshold hearing test in a VR environment. A proven algorithm (modified Hughson-Westlake \cite{franksINTRODUCTIONRATIONALE}) for automated pure-tone audiometry will be used . The participants will be wearing headphones and they can indicate the auditory event by pressing buttons on the VR controllers. By repeating this process at several tones and both ears an audiogram will be generated.
 
-The electroacoustic properties of the HMD device, as well as the used headphones have to be examined and a calibration of the system can be realised with a calibrated headphone test fixture \cite{MiniDSPEARS}.
+The electroacoustic properties of the system, consisting of a headphone amplifier and headphones have to be examined and a calibration of the system can be realised with a calibrated headphone test fixture.
 
-\section{Methodology}
-
-
-The test procedure itself, will be as close to proven automated implementations of pure-tone threshold audiometry.
-
-The finished implementation should be tested with several subjects, to evaluate the reliability and convenience of the pure-tone threshold audiometry implementation. With successful results, this hearing test could be part of an VR application suite offering a range of medical tools.
+The finished implementation should be tested with several subjects, to evaluate the reliability and convenience of the pure-tone threshold audiometry implementation.
 
 The implementation itself can be used in future projects focusing on medical applications, realised in VR.
 
+\section{Methodology}
+The application will be implemented using the Unity Game Engine and the headphones will be driven by a Focusrite Scarlett 2i2 USB interface. With this setup, the project is independent of the used HMD. As each presented stimuli has to be played back at a known level it is necessary to compensate for the frequency sensitivity of the headphones, thus a headphone with a relatively flat frequency response should be used. Furthermore, they should provide good insulation, as only one ear at a time is measured and no sound should reach the other ear which is not under test.
+A headphone test fixture (miniDSP EARS), will be used to measure the frequency response of the system. It is equipped with silicon ears and calibrated measurement microphones and is therefore able to calibrate the digital output and amplification into sound pressure levels. \\
+As the TH Köln is in possession of an audiometry equipment, the VR implementation should be tested against some hearing tests done with the professional equipment.
+
+\section{Preliminary Work}
+After the research on the topics of virtual reality in medical applications and audiometry in general, the headphone calibration procedure was examined. For this a pair of Beyerdynamic DT770 headphones where measured in the anechoic chamber of TH Köln. The measurement results have been processed, so that they can be used for a calibration at the necessary frequencies for a pure-tone air-conduction threshold audiometry. A prototype application in Unity has been implemented, to examine the feasibility of the environment for this project.
+
 \section{Time Schedule}
 
+\begin{figure}[ht!]
+  \centering
+  \includegraphics[width=1\textwidth]{gantt_expose}\\
+  \caption{Time table for the project}
+  \label{figure:gantt_expose}
+\end{figure}
+
+\newpage
 \printbibliography
 
 \end{document}
