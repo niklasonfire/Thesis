@@ -92,33 +92,33 @@ While there are smartphone applications available, no implementations in VR can 
 
 \section{Project Goal}
 
-The goal of this project is the implementation of a pure-tone air-conduction threshold hearing test in a VR environment. A proven algorithm (modified Hughson-Westlake \cite{franksINTRODUCTIONRATIONALE}) for automated pure-tone audiometry will be used. The participants will be wearing headphones and they can indicate the auditory event by pressing buttons on the VR controllers. By repeating this process on several tones and both ears, an audiogram will be generated.
+The goal of this project is the implementation of a pure-tone air-conduction threshold hearing test in a VR environment. A proven algorithm (modified Hughson-Westlake \cite{franksHEARINGMEASUREMENT}) for automated pure-tone audiometry will be used. The participants will be wearing headphones and they can indicate the auditory event by pressing buttons on the VR controllers. By repeating this process on several tones and both ears, an audiogram will be generated.
 
 The electroacoustic properties of the system, consisting of a headphone amplifier and headphones have to be examined and a calibration of the system can be realised with a calibrated headphone test fixture.
 
-The finished implementation should be tested with several subjects, to evaluate the reliability of the pure-tone threshold audiometry implementation.
-
-The implementation itself can be used in future projects focusing on medical applications, realised in VR.
+The finished implementation should be tested with several subjects, to evaluate the reliability of the pure-tone threshold audiometry implementation. If, as proposed, the system will show no big deviations from a standard audiometry, the implementation itself can be used in future projects focusing on medical applications, realised in VR.
 
 \section{Methodology}
-The application will be implemented using the Unity Game Engine in a VR scene. To improve the usability in other projects, only a simple User Interface will be created. The headphones will be driven by a Focusrite Scarlett 2i2 USB interface. With this setup, the project should be independent of the HMD, but for development an Occulus Rift will be used. As each presented stimuli has to be played back at a known level it is necessary to compensate for the frequency sensitivity of the headphones, thus a headphone with a relatively flat frequency response should be used. Furthermore, they should provide good insulation, as only one ear at a time is measured and no sound should reach the other ear which is not under test.
-A headphone test fixture (miniDSP EARS), will be used to measure the frequency response of the system. It is equipped with silicon ears and calibrated measurement microphones and is therefore able to calibrate the digital output and amplification into sound pressure levels. \\
+The application will be implemented using the Unity Game Engine in a VR scene. To improve the usability in other projects, only a simple User Interface will be created. The headphones, Beyerdynamic DT770, will be driven by a Focusrite Scarlett 2i2 USB interface. With this setup, the project should be independent of the HMD, but for development an Occulus Rift will be used. As each presented stimuli has to be played back at a known level it is necessary to compensate for the frequency sensitivity of the headphones, thus a headphone with a relatively flat frequency response is used. Furthermore, they should provide quite good insulation, as only one ear at a time is measured and no sound should reach the other ear, which is not under test.
+A headphone test fixture (miniDSP EARS) will be used to measure the frequency response of the system. Equipped with silicon ears and calibrated measurement microphones, it is able to calibrate the digital output and amplification into sound pressure levels. \\
 As the TH Köln is in possession of audiometry equipment, the VR implementation should be tested against some hearing tests done with the professional equipment. Therefore, different test conditions will be evaluated, to see if the system is able to perform a valid audiometry. Four conditions will be tested in the pilot evaluation of the proposed system:
 
 \begin{enumerate}\label{enum:testconditions}
   \item Audiometer with Audiometry Headphones
-  \item VR Implementation with HMD and Audiometry Headphones
-  \item VR Implementation without HMD and Audiometry Headphones
-  \item VR Implementation with HMD and integrated Headphones
+  \item VR Implementation with HMD and Beyerdynamic DT770
+  \item VR Implementation without HMD and Beyerdynamic DT770
+  \item VR Implementation with HMD and Integrated Headphones
 \end{enumerate}
 
-The first condition will be the baseline for the other test conditions. Condition two checks whether the proposed system works as expected and condition three if there are differences in wearing a HMD or not. The last condition evaluates the possibility of using the builtin headphones of the HMD. If the results of any conditions differ by a significant amount, it is possible to determine the reasons for the differences. \\
-In this pilot evaluation, the order in which a participant will perform the tests, will be randomized. By conducting the evaluation in a randomized order, it is possible to reduce biased results caused by a learning effect. 
+The first condition will be the baseline, which all other conditions will be compared to. Condition two checks whether the proposed system works as expected and condition three if there are differences in wearing a HMD or not. The last condition evaluates the possibility of using the built-in headphones of the HMD. If the results of any conditions differ by a significant amount, it is possible to determine the reasons for the differences. A finding could be, for example, that the system with integrated headphones is not able to produce a detailed audiometry, but be sufficient for a categorization, if the person has hearing issues or not.\\
+
+In this pilot evaluation, the order in which a participant will perform the tests, will be randomized. By conducting the evaluation in a randomized order, it is possible to reduce biased results caused by a learning effect.
 
 
 \section{Preliminary Work}
 After the research on the topics of virtual reality in medical applications and audiometry in general, the headphone calibration procedure was examined. For this a pair of Beyerdynamic DT770 headphones where measured in the anechoic chamber of TH Köln. The measurement results have been processed, so that they can be used for a calibration at the necessary frequencies for a pure-tone air-conduction threshold audiometry. A prototype application in Unity has been implemented, to examine the suitability of the environment for this project.
 
+\newpage
 \section{Time Schedule}
 
 \begin{figure}[ht!]
