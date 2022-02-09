@@ -1,0 +1,405 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1920"
+   height="1080"
+   viewBox="0 0 508 285.75"
+   version="1.1"
+   id="svg5"
+   inkscape:version="1.1.2 (0a00cf5339, 2022-02-04)"
+   sodipodi:docname="hardware_setup.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview7"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:document-units="mm"
+     showgrid="false"
+     units="px"
+     showguides="true"
+     inkscape:snap-object-midpoints="true"
+     inkscape:lockguides="false"
+     inkscape:guide-bbox="true"
+     inkscape:snap-bbox="true"
+     inkscape:bbox-paths="true"
+     inkscape:zoom="0.61822917"
+     inkscape:cx="1061.904"
+     inkscape:cy="642.1567"
+     inkscape:window-width="1920"
+     inkscape:window-height="1011"
+     inkscape:window-x="0"
+     inkscape:window-y="32"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1">
+    <inkscape:grid
+       type="xygrid"
+       id="grid9" />
+  </sodipodi:namedview>
+  <defs
+     id="defs2">
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect17232"
+       is_visible="true"
+       lpeversion="1"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <rect
+       x="571.55008"
+       y="566.71714"
+       width="114.13427"
+       height="55.353634"
+       id="rect12560" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect4643"
+       is_visible="true"
+       lpeversion="1"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect3900"
+       is_visible="true"
+       lpeversion="1"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect3304"
+       is_visible="true"
+       lpeversion="1"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+  </defs>
+  <g
+     inkscape:label="Ebene 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#ffffff;fill-rule:evenodd;stroke-width:0.264583"
+       id="rect143"
+       width="33.633072"
+       height="72.507469"
+       x="221.50204"
+       y="52.210819"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <g
+       id="g17958"
+       style="stroke-width:2;stroke-miterlimit:0;stroke-dasharray:none"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
+      <rect
+         style="fill:#ffffff;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="rect167"
+         width="34.565388"
+         height="80.713028"
+         x="253.74048"
+         y="52.513805" />
+      <rect
+         style="fill:#ffffff;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="rect1424"
+         width="86.158722"
+         height="57.230247"
+         x="293.92984"
+         y="52.346539" />
+      <rect
+         style="fill:#ffffff;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="rect1426"
+         width="9.7165127"
+         height="12.191161"
+         x="332.15094"
+         y="112.07762"
+         inkscape:transform-center-x="0.30528136"
+         inkscape:transform-center-y="-0.22844376" />
+      <rect
+         style="fill:#ffffff;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="rect1428"
+         width="86.158722"
+         height="5.6239543"
+         x="293.92984"
+         y="127.41821" />
+    </g>
+    <rect
+       style="fill:#ffffff;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+       id="rect1570"
+       width="58.976902"
+       height="15.015235"
+       x="397.58047"
+       y="162.9055"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <circle
+       style="fill:#ffffff;stroke:#000000;stroke-width:0.465;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+       id="path1594"
+       cy="170.41312"
+       cx="441.1792"
+       r="6"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <g
+       id="g2595"
+       transform="translate(0,0.13273954)"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
+      <circle
+         style="fill:#ffffff;stroke:#000000;stroke-width:0.465;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path1594-3"
+         cy="170.28038"
+         cx="406.16501"
+         r="3" />
+      <circle
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.757;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path1784"
+         cx="405.11749"
+         cy="169.59502"
+         r="0.2" />
+      <circle
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.757;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path1784-7"
+         cx="407.27322"
+         cy="169.6218"
+         r="0.2" />
+      <circle
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.757;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path1784-7-5"
+         cx="406.12244"
+         cy="171.36195"
+         r="0.2" />
+    </g>
+    <g
+       id="g2595-9"
+       transform="translate(12.171742,0.13273954)"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
+      <circle
+         style="fill:#ffffff;stroke:#000000;stroke-width:0.465;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path1594-3-1"
+         cy="170.28038"
+         cx="406.16501"
+         r="3" />
+      <circle
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.757;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path1784-2"
+         cx="405.11749"
+         cy="169.59502"
+         r="0.2" />
+      <circle
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.757;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path1784-7-7"
+         cx="407.27322"
+         cy="169.6218"
+         r="0.2" />
+      <circle
+         style="fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.757;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path1784-7-5-0"
+         cx="406.12244"
+         cy="171.36195"
+         r="0.2" />
+    </g>
+    <circle
+       style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:0.756999;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+       id="path2830"
+       cx="451.73792"
+       cy="174.35712"
+       r="0.63316429"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.9;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 276.77692,122.88816 c 0.52424,5.75609 1.04846,11.51189 6.04938,16.60828 5.00091,5.09639 14.47786,9.53331 38.03084,11.42468 23.55299,1.89137 61.18037,1.23729 81.16781,1.87151 19.98745,0.63422 22.33409,2.55645 23.50729,4.4331 1.1732,1.87665 1.1732,3.70758 1.1732,5.53827"
+       id="path3302"
+       inkscape:path-effect="#path-effect3304"
+       inkscape:original-d="m 276.77692,122.88816 c 0.52448,5.75607 1.0487,11.51187 1.57265,17.26742 9.47759,4.43736 18.95454,8.87428 28.43141,13.31103 37.62915,-0.65385 75.25653,-1.30793 112.8844,-1.9623 2.34699,1.92258 4.69363,3.84481 7.04006,5.76681 0,1.83126 0,3.66219 0,5.49288"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.9;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 451.73791,174.35712 c 0.0983,1.50021 0.19659,3.00016 -0.0751,7.98013 -0.27167,4.97998 -0.91323,13.43969 -7.19719,26.22243 -6.28396,12.78274 -18.20981,29.88785 -32.43088,38.8474 -14.22106,8.95956 -30.73672,9.77325 -39.93995,9.34883 -9.20323,-0.42442 -11.09367,-2.08718 -12.03903,-5.70196 -0.94537,-3.61477 -0.94537,-9.18135 -0.94537,-14.7483"
+       id="path3898"
+       inkscape:path-effect="#path-effect3900"
+       inkscape:original-d="m 451.73791,174.35712 c 0.0985,1.5002 0.19682,3.00014 0.29485,4.49981 -0.64132,8.46032 -1.28288,16.92003 -1.92471,25.37964 -11.92607,17.10606 -23.85192,34.21117 -35.77828,51.31636 -16.51606,0.81398 -33.03172,1.62767 -49.54797,2.44112 -1.89023,-1.66255 -3.78068,-3.3253 -5.67139,-4.98834 2.6e-4,-5.56653 2.6e-4,-11.13311 0,-16.70006"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <g
+       id="g3863"
+       style="stroke-width:2;stroke-miterlimit:0;stroke-dasharray:none"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path3538"
+         sodipodi:type="arc"
+         sodipodi:cx="335.69958"
+         sodipodi:cy="230.91232"
+         sodipodi:rx="23.807241"
+         sodipodi:ry="33.853134"
+         sodipodi:start="3.1415927"
+         sodipodi:end="6.2831853"
+         sodipodi:arc-type="arc"
+         d="m 311.89234,230.91232 a 23.807241,33.853134 0 0 1 23.80724,-33.85313 23.807241,33.853134 0 0 1 23.80725,33.85313"
+         sodipodi:open="true" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path3562"
+         sodipodi:type="arc"
+         sodipodi:cx="230.81363"
+         sodipodi:cy="-357.1875"
+         sodipodi:rx="10.883061"
+         sodipodi:ry="7.9182086"
+         sodipodi:start="3.1415927"
+         sodipodi:end="0"
+         sodipodi:open="true"
+         sodipodi:arc-type="chord"
+         d="m 219.93057,-357.1875 a 10.883061,7.9182086 0 0 1 5.44153,-6.85737 10.883061,7.9182086 0 0 1 10.88306,0 10.883061,7.9182086 0 0 1 5.44153,6.85737 z"
+         transform="rotate(90)" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path3858"
+         sodipodi:type="arc"
+         sodipodi:cx="230.81363"
+         sodipodi:cy="314.85416"
+         sodipodi:rx="10.883061"
+         sodipodi:ry="8.8071737"
+         sodipodi:start="3.1415927"
+         sodipodi:end="0"
+         sodipodi:open="true"
+         sodipodi:arc-type="chord"
+         d="m 219.93057,314.85416 a 10.883061,8.8071737 0 0 1 10.88306,-8.80718 10.883061,8.8071737 0 0 1 10.88306,8.80718 z"
+         transform="matrix(0,1,1,0,0,0)" />
+    </g>
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text12558"
+       style="fill:black;fill-opacity:1;line-height:1.25;stroke:none;font-family:sans-serif;font-style:normal;font-weight:normal;font-size:40px;white-space:pre;shape-inside:url(#rect12560)" />
+    <g
+       id="g17952"
+       style="stroke-width:2;stroke-miterlimit:0;stroke-dasharray:none"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
+      <g
+         id="g6858"
+         transform="matrix(1.3615749,0,0,1.4738708,-97.088146,-80.810561)"
+         style="stroke-width:1.41182062;stroke-miterlimit:0;stroke-dasharray:none">
+        <path
+           id="rect4338"
+           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:5.336015;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+           d="m 689.27344,591.73633 c -9.84918,0 -17.7793,7.92817 -17.7793,17.77734 v 39.5586 c 0,9.84917 7.93012,17.77734 17.7793,17.77734 h 57.75195 c 1.65718,-0.67797 3.10527,-1.63445 3.9082,-3.46289 1.18646,-2.70179 0.96518,-7.30383 4.60938,-9.57422 3.64419,-2.27039 11.15268,-2.20765 17.87305,-2.12891 6.72036,0.0788 12.65154,0.17414 15.90625,2.48438 3.2547,2.31024 3.83428,6.83224 5.44726,9.43359 1.09851,1.77163 2.67644,2.65199 4.40625,3.24805 h 57.75 c 9.84918,0 17.77734,-7.92817 17.77734,-17.77734 v -39.5586 c 0,-9.84917 -7.92816,-17.77734 -17.77734,-17.77734 z"
+           transform="scale(0.26458333)" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.41182062;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1;stroke-miterlimit:0;stroke-dasharray:none"
+           d="m 200.27043,156.34824 v -1.59611 h 8.55716 v 1.66113"
+           id="path6233"
+           sodipodi:nodetypes="cccc" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.41182062;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1;stroke-miterlimit:0;stroke-dasharray:none"
+           d="m 177.47483,170.77901 h -1.59611 v -8.55716 h 1.66113"
+           id="path6850"
+           sodipodi:nodetypes="cccc" />
+        <path
+           style="fill:none;stroke:#000000;stroke-width:1.41182062;stroke-linecap:butt;stroke-linejoin:round;stroke-opacity:1;stroke-miterlimit:0;stroke-dasharray:none"
+           d="m 231.57727,162.22185 h 1.59611 v 8.55716 h -1.66113"
+           id="path6852"
+           sodipodi:nodetypes="cccc" />
+      </g>
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-weight:normal;font-size:10.5833px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:2;stroke-miterlimit:0;stroke-dasharray:none"
+         x="174.20381"
+         y="167.2179"
+         id="text14678"><tspan
+           sodipodi:role="line"
+           style="stroke-width:2;stroke-miterlimit:0;stroke-dasharray:none"
+           x="174.20381"
+           y="167.2179"
+           id="tspan15244">VR</tspan></text>
+    </g>
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.9;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 265.03303,122.88354 c 0.28786,5.31468 0.5757,10.62908 -10.08488,13.18212 -10.66058,2.55304 -32.26895,2.34502 -43.07349,4.1571 -10.80454,1.81209 -10.80454,5.64387 -10.80454,9.47542"
+       id="path17230"
+       inkscape:path-effect="#path-effect17232"
+       inkscape:original-d="m 265.03303,122.88354 c 0.28809,5.31467 0.57595,10.62907 0.86352,15.94318 -21.60898,-0.20774 -43.21735,-0.41577 -64.82643,-0.62407 2.6e-4,3.8322 2.6e-4,7.66398 0,11.49553"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.5833px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="308.95023"
+       y="84.32933"
+       id="text21944"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"><tspan
+         sodipodi:role="line"
+         id="tspan21942"
+         style="stroke-width:0.264583"
+         x="308.95023"
+         y="84.32933">Computer</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-weight:normal;font-size:10.5833px;line-height:1.25;font-family:sans-serif;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="396.02383"
+       y="188.87617"
+       id="text30990"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"><tspan
+         sodipodi:role="line"
+         id="tspan30988"
+         style="stroke-width:0.264583"
+         x="396.02383"
+         y="188.87617">Interface</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.5833px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
+       x="304.51895"
+       y="191.11386"
+       id="text33634"
+       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"><tspan
+         sodipodi:role="line"
+         id="tspan37114"
+         x="304.51895"
+         y="191.11386">Headphones</tspan></text>
+  </g>
+</svg>
