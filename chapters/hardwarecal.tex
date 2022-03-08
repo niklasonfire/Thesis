@@ -5,11 +5,19 @@ The system consists of four separate devices. A computer runs the software and d
 \image{hardware_setup}{Diagram showing the hardware components}
 
 
+% List of used devices. Describe them, link to datasheets..
+
+
+
 \subsubsection{Standard Calibration Procedure}
-The electro-acoustic calibration of the audiometer and the headphones ensures, that the device performs within the technical specifications. Furthermore, during the calibration process the SPL (sound pressure level) measurement is normalized to the normative hearing threshold of \qty{0}{\dB\of{HL}}, also called \textit{reference equivalent threshold sound pressure level}  (RETSPL). This is done by coupling a sound level meter to the headphones via a standard ear simulator or acoustic coupler. The coupler is a cavity designed in a way, that its acoustic impedance is similar to the acoustic impedance of the average human ear. Apart from simulating the acoustic properties of the ear, the coupler is needed to correctly place the headphones onto the sound level meter in a defined and reproducable way. The headphones are pressed onto the coupler with a force of \qty{50}{N} \cite{ISO3898}. 
+The electro-acoustic calibration of the audiometer and the headphones ensures, that the device performs within the technical specifications. All parts involved in the signal path, the  amplifier converting the digital into an electric signal as well as the headphones which are not equally sensitive at all frequencies, cause the sound pressure to vary, depending on the frequency that should be reproduced. In comparison to the headphones, the frequency response of the headphone amplifier can be expected relatively flat. Though, without measuring the sensitivity, no statement can be made about the electric level that is produced by a certain digital level. At a fixed frequency the change in electric level should be linear to changes in digital level. In other words, an increase of \qty{5}{\dB\of{FS}} should result in an increased electric level of \qty{5}{\dB}.\\
+The earphones
 
+Furthermore, during the calibration process the SPL (sound pressure level) measurement is normalized to the normative hearing threshold of \qty{0}{\dB\of{HL}}, also called \textit{reference equivalent threshold sound pressure level}  (RETSPL). This is done by coupling a sound level meter to the headphones via a standard ear simulator or acoustic coupler. The coupler is a cavity designed in a way, that its acoustic impedance is similar to the acoustic impedance of the average human ear. Apart from simulating the acoustic properties of the ear, the coupler is needed to correctly place the headphones onto the sound level meter in a defined and reproducable way. The headphones are pressed onto the coupler with a force of \qty{50}{N} \cite{ISO3898}.
 
-With this setup, it is possible to obtain the electrical or digital levels needed to produce a sound pressure level, that is equal to the RETSPL. For specific headphone and signal generator combinations these values can be obtained from standards like \cite{ISO3897}. \\
+% create symbolic diagram showing the signal path with corresponding frequency responses that influence the output
+
+With this setup, it is possible to obtain the electric or digital levels needed to produce a sound pressure level, that is equal to the RETSPL. For specific headphone and signal generator combinations these values can be obtained from standards like \cite{ISO3897}. \\
 
 
 
