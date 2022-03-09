@@ -14,15 +14,16 @@ Audio is delivered by integrated speakers, which can be replaced by aftermarket 
 The possibility of choosing any audio output device in the operating system of the PC is one advantage of tethered VR systems. Furthermore, the system performance is independent of the VR headset, thus should be applicable to other hardware. The USB Audio-Interface Focusrite Scarlett 2i2 will be used for amplification. It supports sample rates up to \qty{192}{\kilo\hertz} and has a very low Total Harmonic Distortion (THD+N) of less than \qty{0.002}{\percent}. The dynamic range is stated with \qty{104}{\dB(A-weighted)}. The low THD+N is especially important for this kind of application, as very low levels need to be produced. A high noise-floor would lead to a low signal-to-noise ration, when the stimuli level is low. Producing stimuli at the threshold of hearing, requieres the noise-floor to be much lower than the thresold of hearing. In a publication about a similar task, the problem has occured when using the integrated soundcard of the PCs mainboard \cite{ComputerBasedAudiometer}. Another technical restriction is the limition by the Unity Game Engine, which will be discussed in chapter \ref{subsec_softwareImpl}.
 
 
+
 \subsubsection{Standard Calibration Procedure}
 The electro-acoustic calibration of the audiometer and the headphones ensures, that the device performs within the technical specifications. All parts involved in the signal path, the  amplifier converting the digital into an electric signal as well as the headphones which are not equally sensitive at all frequencies, cause the sound pressure to vary, depending on the frequency that should be reproduced. In comparison to the headphones, the frequency response of the headphone amplifier can be expected relatively flat. Though, without measuring the sensitivity, no statement can be made about the electric level that is produced by a certain digital level. At a fixed frequency the change in electric level should be linear to changes in digital level. In other words, an increase of \qty{5}{\dB\of{FS}} should result in an increased electric level of \qty{5}{\dB}.\\
-The earphones
+
 
 Furthermore, during the calibration process the SPL (sound pressure level) measurement is normalized to the normative hearing threshold of \qty{0}{\dB\of{HL}}, also called \textit{reference equivalent threshold sound pressure level}  (RETSPL). This is done by coupling a sound level meter to the headphones via a standard ear simulator or acoustic coupler. The coupler is a cavity designed in a way, that its acoustic impedance is similar to the acoustic impedance of the average human ear. Apart from simulating the acoustic properties of the ear, the coupler is needed to correctly place the headphones onto the sound level meter in a defined and reproducable way. The headphones are pressed onto the coupler with a force of \qty{50}{N} \cite{DINISO3898}.
 
 Figure \ref{figure:system_tf} shows the different components that have impact on the system transfer function. Each part has a transfer function of which the inverse transfer function has to be subtracted to gain a linear frequency response. Between each stage, the signal is transfered on a different medium (digital, electric and sound pressure) or has another point of reference (sound pressure level and hearing level). Although each element has its own transfer function, the system is adjusted as a whole during calibration.  \\
 
-With this setup, it is possible to obtain the electric or digital levels needed to produce a sound pressure level, that is equal to the RETSPL. After the finished calibration and normalisation, the frequency response in Hearing Levels should be linear. For specific headphone and signal generator combinations these values can be obtained from standards like \cite{DINISO3897}. \\
+With this setup, it is possible to obtain the electric or digital levels needed to produce a sound pressure level, that is equal to the RETSPL. After the finished calibration and normalisation, the frequency response in Hearing Levels should be linear. For specific headphone and signal generator combinations these values can be obtained from standards like DIN ISO 389-8 \cite{DINISO3898}. The reference for normalisation (threshold of hearing) is standardized in \cite{DINISO3897}.\\
 
 
 \image{system_tf}{Symbolic representation of the single components which are calibrated. The dotted lines represent the inverse transfer functions, which in case of the Ear represent the Hearing Threshold}
@@ -30,14 +31,31 @@ With this setup, it is possible to obtain the electric or digital levels needed 
 
 \subsubsection{Modified Calibration Procedure}
 
-As there is no acoustic coupler available, the calibration of the proposed system will be established by using an already calibrated USB-Audiometer.
+As there is no acoustic coupler available, the calibration of the proposed system will be established by using an already calibrated USB-Audiometer. Instead of measuring the actual sound pressure level at the eardrum and then normalising it to the hearing threshold, a relative measurement of a certain hearing level with a calibrated Audiometer will be the basis of the calibration. The measured levels are then reproduced by the proposed system on the same measurement rig. This way it is possible to obtain the frequency dependent digital levels, necessary to produce the corresponding sound pressure levels at a certain hearing level.\\
+
+\begin{table}[!ht]
+    \centering
+    \begin{tabular}{@{}lcl@{}}
+    \toprule
+        Name & Lab-Nr & Info \\ \midrule
+        Lenovo Yoga 7 & xxx & Measurement software \\ \midrule
+        miniDSP EARS & 16-86 & Headphone Measurement Rig \\ \midrule
+        Audiometer Oscilla USB350B & 10.39 & Audiometer with Headphones \\ \midrule
+        Laptop with \\Software AudioConsole 4.3.0 & 03.200 & Notebook with Audiometer software \\ \midrule
+        Focusrite Scarlett 2i2 & 16.68 & USB audio interface\\&& for headphone amplification \\ \midrule
+        Beyerdynamic DT770 & xxx & Headphones for calibration \\ \bottomrule
+    \end{tabular}
+    \label{cal_devicelist}
+    \caption{All devices involved in the calibration process}
+\end{table}
+
+
+The USB-Audiometer Oscilla USB350B is an Audiometer developed for the use in occupational safety. Thus, it is easy to use and consists of an audio amplifier with built-in response button and fixed headphones. The device is controlled by the AudioConsole 4.3.0 software and offers various methods for hearing tests. Automated methods like modified Hughson-Westlake, as well as manual hearing tests can be conducted. This is important, as for the calibration it is necessary to produce constant stimuli at a fixed frequency and level.
 
 
 
-% difference to standard audiometry devices (retspl values can be looked up in standards)
-% describe standard calibration procedure
 % describe my calibration procedure
-% list of used and calibrated devices (with lab-nr/serial-nr)
+
 
 
 
