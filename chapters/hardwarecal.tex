@@ -42,22 +42,41 @@ As there is no acoustic coupler available, the calibration of the proposed syste
         Lenovo Yoga 7 & xxx & Measurement software \\ \midrule
         miniDSP EARS & 16-86 & Headphone Measurement Rig \\ \midrule
         Audiometer Oscilla USB350B & 10.39 & Audiometer with Headphones \\ \midrule
-        Lenovo Z360 & 03.200 & Notebook with Audiometer software \\ \midrule
+        Lenovo Z360 & 03.200 & laptop with Audiometer software \\ \midrule
         Focusrite Scarlett 2i2 & 16.68 & USB audio interface\\&& for headphone amplification \\ \midrule
         Beyerdynamic DT770 & xxx & Headphones for calibration \\ \bottomrule
     \end{tabular}
-    \label{cal_devicelist}
+    \label{table:cal_devicelist}
     \caption{All devices involved in the calibration process}
 \end{table}
 
 
 The USB-Audiometer Oscilla USB350B is an Audiometer developed for the use in occupational safety. Thus, it is easy to use and consists of an audio amplifier with built-in response button and fixed headphones. The device is controlled by the AudioConsole 4.3.0 software and offers various methods for hearing tests. Automated methods like modified Hughson-Westlake, as well as manual hearing tests can be conducted. This is important, as for the calibration it is necessary to produce constant stimuli at a fixed frequency and level.\\
 
-The sound pressure produced by the audiometer is measured with a miniDSP EARS headphone test fixture. It is a measurement rig consisting of two calibrated measurement microphones fitted inside simulated silicone ears. The test fixture can be connected to a PC via USB.  
+The sound pressure produced by the audiometer is measured with a miniDSP EARS headphone test fixture. It is a measurement rig consisting of two calibrated UMIK-1 measurement microphones fitted inside simulated silicone ears. The test fixture can be connected to a PC via USB. There are calibration files available from the manufacturer, with different correction curves, for each microphone. These correction curves are either the inverse frequency response of the microphones alone, or with the microphones attached to the ear simulator. It should be noted, that the miniDSP EARS does not fulfil any industry-standards, which should not be a problem in the case of the evaluation of this system \cite{MiniDSPEARS}. The integrated USB interface can be used without any drivers with the free software \textit{Room EQ Wizard} (REW). REW is a software tool, which offers many tools for audio device or room acoustic measurement, especially impulse response measurement. In the case of the calibration of the VR system, the real-time frequency analyzer and the signal generator where used. A very useful function is the averaging of several measurement traces. \\
+
+A Focusrite Scarlett 2i2 is used as the general audio interface. The main benefit of using a USB device as the amplifier for the audio output, is that it allows to use different PC's. As long as the PC's use the same software driver for the USB device, it will produce the same audio output. The interface supports sample rates up to \qty{192}{\kilo\hertz} and has a very low Total Harmonic Distortion (THD+N) of less than \qty{0.002}{\percent}. The dynamic range is stated with \qty{104}{\dB(A-weighted)}. This ensures a clean and stable output signal.
 
 % describe my calibration procedure
+% - measurement of the sound pressure level (digital level) of certain hearing levels.
+% -
+The first step of the calibration process is the measurement of levels produced by the Oscilla USB350B audiometer. For this the headphones of the audiometer were fitted onto the miniDSP EARS measurement rig. The audiometer is connected to a laptop, which runs the software AudioConsole 4.3.0. With the software it is possible to control the signal which is played back by the audiometer, so a sinusoidal signal at a specified frequency and hearing level can be set. The miniDSP EARS are connected to a laptop running REW for measurement. Before the measurement was conducted, the device-specific microphone calibration files, provided by the manufacturer, had to be applied to the input channels of REW. The \textit{real-time analyzer} (RTA) view was used to during measurement. One frequency at a time had to be captured and included multiple repetitions, each time the audiometer headphones were taken off and placed back on the miniDSP EARS. Different placement on the EARS lead to deviating measurements, which where averaged by repeating this process. For a better frequency resolution, more frequencies than necessary for a normal hearing test, were measured, see table \ref{table:calibration_measurement}. To achieve a good SNR in the measured signal, the output level of the audiometer was set to \qty{30}{\dB} for all frequencies.\\
 
 
+\begin{table}[!ht]
+  \centering
+\begin{tabular}{@{}llllllllllll@{}}
+  \toprule
+  & Hz    &       &       &       &       &       &       &       &       &       &       \\ \midrule
+  & 125   & 250   & 500   & 750   & 1000  & 1500  & 2000  & 3000  & 4000  & 6000  & 8000  \\ \midrule
+  \unit{\dB\of{FS}} &       &       &       &       &       &       &       &       &       &       &       \\
+  Left                           & -29.0 & -25.6 & -37.5 & -45.1 & -50.0 & -46.0 & -46.6 & -45.1 & -50.5 & -43.7 & -33.5 \\
+  Right                          & -27.2 & -30.7 & -39.6 & -46.6 & -51.1 & -45.9 & -49.6 & -46.1 & -49.8 & -44.4 & -33.0 \\
+  \bottomrule
+\end{tabular}
+\caption{Digital levels produced by the OSCILLA USB350B at \qty{30}{\dB\of{HL}} measured with miniDSP EARS.}
+\label{table:calibration_measurement}
+\end{table}
 
 
 
