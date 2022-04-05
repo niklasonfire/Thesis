@@ -60,26 +60,31 @@ A Focusrite Scarlett 2i2 is used as the general audio interface. The main benefi
 % describe my calibration procedure
 % - measurement of the sound pressure level (digital level) of certain hearing levels.
 % -
-The first step of the calibration process is the measurement of levels produced by the Oscilla USB350B audiometer. For this the headphones of the audiometer were fitted onto the miniDSP EARS measurement rig. The audiometer is connected to a laptop, which runs the software AudioConsole 4.3.0. With the software it is possible to control the signal which is played back by the audiometer, so a sinusoidal signal at a specified frequency and hearing level can be set. The miniDSP EARS are connected to a laptop running REW for measurement. Before the measurement was conducted, the device-specific microphone calibration files, provided by the manufacturer, had to be applied to the input channels of REW. The \textit{real-time analyzer} (RTA) view was used to during measurement. One frequency at a time had to be captured and included multiple repetitions, each time the audiometer headphones were taken off and placed back on the miniDSP EARS. Different placement on the EARS lead to deviating measurements, which where averaged by repeating this process. For a better frequency resolution, more frequencies than necessary for a normal hearing test, were measured, see table \ref{table:calibration_measurement}. To achieve a good SNR in the measured signal, the output level of the audiometer was set to \qty{30}{\dB} for all frequencies.\\
+The first step of the calibration process is the measurement of levels produced by the Oscilla USB350B audiometer. For this the headphones of the audiometer were fitted onto the miniDSP EARS measurement rig. The audiometer is connected to a laptop, which runs the software AudioConsole 4.3.0. With the software it is possible to control the signal which is played back by the audiometer, so a sinusoidal signal at a specified frequency and hearing level can be set. The miniDSP EARS are connected to a laptop running REW for measurement. Before the measurement was conducted, the device-specific microphone calibration files, provided by the manufacturer, had to be applied to the input channels of REW. The \textit{real-time analyzer} (RTA) view was used to during measurement. One frequency at a time had to be captured and included multiple repetitions, each time the audiometer headphones were taken off and placed back on the miniDSP EARS. Different placement on the EARS lead to different input levels, which where averaged by repeating this process. This was repeated for every frequency and for a better frequency resolution, more frequencies than necessary, for a normal hearing test, were measured, see table \ref{table:calibration_measurement}. To achieve a good SNR in the measured signal, the output level of the audiometer was set to \qty{30}{\dB} for all frequencies.\\
 
 
-\begin{table}[!ht]
-  \centering
-\begin{tabular}{@{}llllllllllll@{}}
-  \toprule
-  & Hz    &       &       &       &       &       &       &       &       &       &       \\ \midrule
-  & 125   & 250   & 500   & 750   & 1000  & 1500  & 2000  & 3000  & 4000  & 6000  & 8000  \\ \midrule
-  \unit{\dB\of{FS}} &       &       &       &       &       &       &       &       &       &       &       \\
-  Left                           & -29.0 & -25.6 & -37.5 & -45.1 & -50.0 & -46.0 & -46.6 & -45.1 & -50.5 & -43.7 & -33.5 \\
-  Right                          & -27.2 & -30.7 & -39.6 & -46.6 & -51.1 & -45.9 & -49.6 & -46.1 & -49.8 & -44.4 & -33.0 \\
-  \bottomrule
+\begin{table}[]
+\begin{tabular}{llllllllllll}
+\toprule
+ & Hz    &       &       &       &       &       &       &       &       &       &       \\ \midrule
+                   & 125   & 250   & 500   & 750   & 1000  & 1500  & 2000  & 3000  & 4000  & 6000  & 8000  \\ \midrule
+USB350B    & \unit{\dB\of{FS}}      &       &       &       &       &       &       &       &       &       &       \\
+Left               & -59.1 & -67.2 & -76.8 & -81.3 & -85.8 & -81.7 & -82.6 & -78.1 & -72.0 & -78.3 & -64.5 \\
+Right              & -59.7 & -69.0 & -75.2 & -82.4 & -85.8 & -86.1 & -83.8 & -82.3 & -72.3 & -80.6 & -62.5 \\ \midrule
+DT770              &       &       &       &       &       &       &       &       &       &       &       \\
+Left               & -29.0 & -25.6 & -37.5 & -45.1 & -50.0 & -46.0 & -46.6 & -45.1 & -50.5 & -43.7 & -33.5 \\
+Right              & -27.2 & -30.7 & -39.6 & -46.6 & -51.1 & -45.9 & -49.6 & -46.1 & -49.8 & -44.4 & -33.0 \\ \bottomrule
 \end{tabular}
-\caption{Digital levels produced by the OSCILLA USB350B at \qty{30}{\dB\of{HL}} measured with miniDSP EARS.}
+\caption{Digital input levels produced by the OSCILLA USB350B at \qty{30}{\dB\of{HL}} and output levels necessary to reproduce these levels with Focusrite Scarlett 2i2 and Beyerdynamic DT770.}
 \label{table:calibration_measurement}
 \end{table}
 
+These values represent the spectral response of the audiometer, including the normalization to the hearing threshold, the headphones and the measurement rig. In the second step of the calibration process, the audiometer and headphones are exchanged for the Focusrite Scarlett 2i2 interface and Beyerdynamic DT770 headphones. The output level of the USB interface and the system volume of the operating system are set to a fixed level and must not be changed anymore. It is crucial that the calibration is only valid for these level settings. In REW the signal generator and the RTA are now used to generate a sinewave at a given frequency, the digital level of the signal is adjusted, until it matches the level found in table \ref{table:calibration_measurement}. For this, the captured audiometer frequency response can be overlayed in the RTA view and the generated signal can be adjusted until the curves match exactly. When this is repeated for all frequencies, the digital output levels at which a signal has to be played back, to produce the SPL corresponding to \qty{30}{\dB\of{HL}}. Note that, there is a difference of about \qty{30}{\dB\of{FS}} between the two measurements. This difference is due to a chosen output gain setting on the Focusrite Scarlett 2i2, which is necessary because of a restriction in Unity. To save computing resources, sounds lower than \qty{-80}{\dB\of{FS}} are not played back, chapter \ref{chap:venv} goes into more detail about this.\\
 
 
+
+
+\subsubsection{Calibration Verification Process}
 
 
 
