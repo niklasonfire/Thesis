@@ -46,11 +46,11 @@
 \addbibresource{bib/literature.bib}
 
 
-\newcommand{\image}[2]{
- \begin{figure}[h]
+\newcommand{\image}[4]{
+ \begin{figure}[#2]
    \centering
-   \includegraphics[width=0.7\textwidth]{#1}\\
-   \caption{#2}
+   \includegraphics[width=#3\textwidth]{#1}\\
+   \caption{#4}
    \label{figure:#1}
  \end{figure}
 }
@@ -185,7 +185,11 @@ This chapter describes the system setup, its electroacoustic calibration, the so
 \setcounter{section}{0} % Nummerierung der Gliederungsebene "section" auf 0 setzen
 \renewcommand*\thesection{\Alph{section}} % Nummerierungsart für die Gliederungsebene "section"
 % auf Großbuchstaben setzen
-\section{Appendix}\label{appendix}
+\section{Apendix}\label{appendix:calibration_file}
+Example Calibration File
+\image{sample_calibration_file}{h}{0.7}{Example of a calibration file, each frequency on a new line with tab separated level.}
+\section{Apendix}\label{appendix}
+ApendixB
 
 
 \newpage
