@@ -64,17 +64,19 @@ The first step of the calibration process is the measurement of levels produced 
 
 
 \begin{table}[]
+  %\centering
+  \resizebox{\textwidth}{!}{
 \begin{tabular}{llllllllllll}
 \toprule
- & Hz    &       &       &       &       &       &       &       &       &       &       \\ \midrule
+                   & Hz    &       &       &       &       &       &       &       &       &       &  \\
                    & 125   & 250   & 500   & 750   & 1000  & 1500  & 2000  & 3000  & 4000  & 6000  & 8000  \\ \midrule
-USB350B    & \unit{\dB\of{FS}}      &       &       &       &       &       &       &       &       &       &       \\
-Left               & -59.1 & -67.2 & -76.8 & -81.3 & -85.8 & -81.7 & -82.6 & -78.1 & -72.0 & -78.3 & -64.5 \\
-Right              & -59.7 & -69.0 & -75.2 & -82.4 & -85.8 & -86.1 & -83.8 & -82.3 & -72.3 & -80.6 & -62.5 \\ \midrule
+USB350B            & \unit{\dB\of{FS}}      &       &       &       &       &       &       &       &       &       &       \\
+Left               & -59,1 & -67,2 & -76,8 & -81,3 & -85,8 & -81,7 & -82,6 & -78,1 & -72,0 & -78,3 & -64,5 \\
+Right              & -60,7 & -69,8 & -75,8 & -82,2 & -85,8 & -83,7 & -81,2 & -78,5 & -75,5 & -80,6 & -65,1 \\ \midrule
 DT770              &       &       &       &       &       &       &       &       &       &       &       \\
-Left               & -29.0 & -25.6 & -37.5 & -45.1 & -50.0 & -46.0 & -46.6 & -45.1 & -50.5 & -43.7 & -33.5 \\
-Right              & -27.2 & -30.7 & -39.6 & -46.6 & -51.1 & -45.9 & -49.6 & -46.1 & -49.8 & -44.4 & -33.0 \\ \bottomrule
-\end{tabular}
+Left               & -29,0 & -25,6 & -37,5 & -45,1 & -50,0 & -46,0 & -46,6 & -45,1 & -50,5 & -43,7 & -33,5 \\
+Right              & -27,2 & -30,7 & -39,6 & -46,6 & -51,1 & -45,9 & -49,6 & -46,1 & -49,8 & -44,4 & -33,0 \\ \bottomrule
+\end{tabular}}
 \caption{Digital input levels produced by the OSCILLA USB350B at \qty{30}{\dB\of{HL}} and output levels necessary to reproduce these levels with Focusrite Scarlett 2i2 and Beyerdynamic DT770.}
 \label{table:calibration_measurement}
 \end{table}
@@ -87,9 +89,30 @@ Of each of these values then \qty{30}{dB} were subtracted, which finally yields 
 
 One condition of the pilot evaluation tests, wether the integrated headphones of the Occulus Quest can be used for the audiometry. Therefore, another calibration was conducted, with the same procedure but slightly different hardware. The input levels of the audiometer could be reused for this measurement. New output levels had to be measured, as the VR headphones are directly controlled by the HMD. The output gain can only be set in the Windows audio settings and a level of \qty{20} was chosen.\\
 
-For the implementation in Unity, the calibration for \qty{0}{\dB\of{HL}} can be saved in a text document for each side, where the frequency and the level are separated by tabs and each frequency-level pair is written into new line, see Apendix \ref{appendix:calibration_file}. The Unity implementation can read this file and adjust the stimuli level corresponding to the calibration values.
+For the implementation in Unity, the calibration for \qty{0}{\dB\of{HL}} can be saved in a text document for each side, where the frequency and the level are separated by tabs and each frequency-level pair is written into new line, see Apendix \ref{appendix:calibration_file}. The Unity implementation can read this file and compute the stimuli level based on the calibration values.
 
 \subsubsection{Calibration Verification Process}
+The first step of verifying the success of the calibration, was to check wether the generated digital levels in REW, were translatable to the software implementation in Unity. Therefore a test scene was written, in which it is possible to set a stimuli at a specific frequency and hearing level. The actual digital level Unity outputs is displayed too. With this scene several stimuli at different hearing levels were played back and the SPL measured with the miniDSP EARS. These were then compaired to the SPL produced by the audiometer.\\
+
+After this technical verification, a functional check was conducted, by comparing the known hearing thresholds of a person, to the actual hearing levels produced by the system. Therefore an audiometry with the Oscilla USB350B was conducted and afterwards the subject checked whether the stimuli at the hearing threshold evoke the same hearing perception.\\
+
+In the following chapter the difficulties and problems during calibration will be discussed.
+
+
+\subsubsection{Calibration Procedure Discussion}
+Already during the first part of the calibration it became apparent where difficulties could occur. At higher frequencies, especially \qty{6000}{\Hz}, there was a noticeable level difference depending on the placement on the EARS. Although close attention was paid to the constant placement of the headphones, relatively large deviations in the measured level were found. While there is low standard deviation about \qtyrange{0.5}{2}{\dB}, in all frequencies, at \qty{6}{\kilo\Hz} the standard deviation is over \qty{6}{\dB}. Table \ref{table:std_dev_6k} show an excerpt from the measurements. The average level and standard deviation for frequencies between \qtyrange{2000}{8000}{\Hz} are displayed.
+
+\begin{table}[]
+  \centering
+  \begin{tabular}{@{}llllll@{}}
+  \toprule
+  Frequency  & 2000   & 3000   & 4000   & 6000   & 8000   \\ \midrule
+  Average dB & -83,74 & -78,23 & -75,52 & -80,58 & -65,14 \\
+  STD.DEV    & 0,55   & 0,83   & 1,62   & 6,46   & 1,84   \\ \bottomrule
+  \end{tabular}
+\caption{Excerpt from the calibration measurements. At \qty{6000}{\Hz} the standard deviation is much higher than at the other frequencies.}
+\label{table:std_dev_6k}
+\end{table}
 
 
 
