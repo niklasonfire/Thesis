@@ -1,3 +1,19 @@
 % !TEX root = ../main.tex
+The audio output and hardware controls, as well as the test procedure itself are controlled by a scene implemented in the game engine Unity. In this programming environment all the tools, necessary for the implementation were given.
 
-Here is the software architecture and stuff described
+
+\subsubsection{Virtual Reality Environment}
+\label{chap:venv}
+The program is implemented with the game engine Unity \cite{UnityRealTime} Version 2020.3.22f1. Unity offers plenty of tools for the development of VR applications, like a unified toolkit for input methods, independent of the device manufacturer and inbuilt spatial audio features. Although for this project no spatial audio is needed, it is helpful as the program can be part of other projects where spatial audio is needed. \\
+In Unity scenes can be created, in which different kind of objects can be loaded. For visual representation objects like a camera, light source and light-reflecting objects like the floor are the minimum necessary. Objects can have properties, either descriptive like the name or the coordinates in the gameworld, or more complex like how they behave on certain events or in relation to other game objects. Gameobjects themselves can be ordered hierarchical, meaning a gameobject can itself hold other gameobjects. Many gameobjects are preconfigured with certain properties, but every gameobject can be extended by the user by attaching scripts as properties. These scripts are written in the programming language C\# and allow the programmer to access the Unity \textit{API} (Application Programming Interface). From these scripts other objects can be referenced, called, created or deleted.\\
+
+
+Two plug-ins were used in order to use the Occulus Rift with Unity, the "XR Plugin Management" and "XR Interaction Toolkit". \textit{XR} (Extended Reality) is a collectiv term for Virtual Reality, Augmented Reality and Mixed Reality. The first is a plug-in which handles the communication to XR devices of different brands. Each manufacturer provides their own plug-in for connections and with the "XR Plugin Manager" the programmer only has to choose which brand the VR device is, and as soon as the game is started, connected XR devices are searched in the order they are defined in the manager. The other package is for the interpretation and use of input actions made by either the controllers or the position of the XR device in the real world. This makes it easier, to map input of any form, to an event in the game and thus leading to an interaction with the game world.\\
+
+For a minimal scene for VR rendering the project template "Universal Render Pipeline" was chosen, as it supports a wide range of hardware and is able to adapt the resources to the hardware. Other aspects like detailed rendering options and graphic settings are not that important for this project, but can help if the software will be extended in future use. In the empty scene only a floor and a light source are visible, what is later rendered to the players eyes is the view of a camera object. Without interaction the view would never change, thus the camera object is hierarchically ordered in a stack of gameobjects, also called XR Rig.  The XR Rig can be understood as all the components that the player brings into the game. Usually this means a camera for the view, the controllers for interaction in the game world, and also the body movement, which is coupled to the translation and rotation of the XR Rig in the game world. For the
+
+Mention the restriction of Unity not playing back sounds <-80 dB.
+
+
+\subsubsection{Software Archicture}
+\label{chap:software_arch}
