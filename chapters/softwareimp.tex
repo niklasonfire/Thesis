@@ -16,22 +16,63 @@ During audiometry the participant should not be distracted by visual cues, thus 
 
 For audio playback and output Unity offers some game objects like "AudioClips" and "AudioSources" as well as tools like the "AudioMixer". For game objects to play sounds, they have to have an "AudioClip" component attached. This "AudioClip" itself has an "AudioSource" attached, which is the reference to an audio asset file. These audio related game objects offer functions for playback and volume and even more extended attributes like reverb zones and setting how they behave in spatial audio. The volume can be set on a linear scale from \qtyrange{0}{1}, which is why in this project another approach for setting the level was chosen. Although, a simple function for the conversion from linear to logarithmic scale and vice versa could be implemented, the integrated "AudioMixer" is better suited for this task.
 
-As the name implies, the AudioMixer allows mixing different signals and apply changes globally. The AudioMixer is divided into so called Groups. The output of AudioSources can be routed into the AudioMixer directly or into Groups, which in return can be nested. This way complex signal chains can be built. Snapshots of AudioMixer states can be saved and recalled. In this project the AudioMixer was used for two tasks, the correct output level and playing back the stimuli as a pulsed tone. For those tasks the AudioMixer is set up as two groups, a Master and a Stimuli group. The Stimuli group is a subgroup of the Master, thus its ouput depends on the level settings of the Master. The level of the Stimuli group sets the output level according to the current hearing level and relative to the calibration offset at that frequency. The pulsed stimulus is created by switching between two Snapshots, one where the Master level is conpletely turned off and one where it is at \qty{0}{\dB}. The duty cycle and transition time between Snapshots can be set and used to shape the signal according to the audiometry standards, see figure \ref{pulse_envelope}.
-
-\image{pulse_envelope}{h}{0.7}{Envelope for the pulsed signal in automated audiometry according to DIN IEC 60645-1 \cite{DIN606451201808}}
+As the name implies, the AudioMixer allows mixing different signals and apply changes globally. The AudioMixer is divided into so called Groups. The output of AudioSources can be routed into the AudioMixer directly or into Groups, which in return can be nested. This way complex signal chains can be built. Snapshots of AudioMixer states can be saved and recalled. In this project the AudioMixer was used for two tasks, the correct output level and playing back the stimuli as a pulsed tone. For those tasks the AudioMixer is set up as two groups, a Master and a Stimuli group. The Stimuli group is a subgroup of the Master, thus its ouput depends on the level settings of the Master. The level of the Stimuli group sets the output level according to the current hearing level and relative to the calibration offset at that frequency. The pulsed stimulus is created by switching between two Snapshots, one where the Master level is conpletely turned off and one where it is at \qty{0}{\dB}. The duty cycle and transition time between Snapshots can be set and used to shape the signal according to the audiometry standards, see figure \ref{figure:pulse_envelope}. The behaviour of the AudioMixer is controlled by a self developed game object named AudioManager, more details on the implementation will be given in chapter \ref{chap:software_arch}.
 
 
+\image{pulse_envelope}{}{0.7}{Envelope for the pulsed signal in automated audiometry according to DIN IEC 60645-1 \cite{DIN606451201808}}
+
+\begin{table}[]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}ll@{}}
+\toprule
+Requirements for pulsed sequences in automated audiometry &                                                               \\ \midrule
+Rise Time BC                 & \qtyrange{20}{50}{\milli\s}                             \\
+Drop Time EG                 & \qtyrange{20}{50}{\milli\s}                             \\
+Rise/fall curve              & Continous and steady rise and fall between BC and EG          \\
+On Phase CE                  & \qty{>150}{\milli\s}                                    \\
+On/Off Phases                & FJ and JK must be between \qtyrange{185}{265}{\milli\s} \\
+On/Off Ratio                 & Level GI must be at least \qty{20}{\dB} below CE              \\ \bottomrule
+\end{tabular}%
+}
+\caption{Requirements for the pulsed signal in automated audiometries.}
+\label{table:envelope_table}
+\end{table}
+
+The source files for the stimuli were created with the signal generator of the software REW and saved as wav-files. Each audiofile is a \qty{60}{s} sinus with a RMS level of \qty{-20}{\dB\of{FS}} at a \qty{48}{\kilo\Hz} sampling rate and \qty{32}{\bit} floating-point resolution. When the stimuli at a certain frequency is generated in the implementation the continous signal is played back and by a costum function the two Snapshots of the AudioMixer Master group are switched. The correct implementation of the requirements stated in DIN IEC 60645-1 was verified by recording a sequence with the miniDSP EARS and reviewing the waveform.
+
+\begin{figure}[h!]
+\centering
+\begin{subfigure}{0.6\textwidth}
+    \includegraphics[width=\textwidth]{envelope_on_cut}
+    \caption{\qty{250}{\milli\s} On-Time}
+    \label{fig:on_time}
+\end{subfigure}
+
+\begin{subfigure}{0.6\textwidth}
+    \includegraphics[width=\textwidth]{envelope_off_cut}
+    \caption{\qty{239}{\milli\s} Off-Time}
+    \label{fig:off_time}
+\end{subfigure}
+
+\begin{subfigure}{0.6\textwidth}
+    \includegraphics[width=\textwidth]{envelope_rise_cut}
+    \caption{\qty{21}{\milli\s} Rise-Time}
+    \label{fig:rise_time}
+\end{subfigure}
+
+\caption{Subreferences in \LaTeX.}
+\label{fig:onofftimes}
+\end{figure}
 
 
 
+Figures \ref{fig:onofftimes}\subref{fig:on_time}, \ref{fig:onofftimes}\subref{fig:off_time} and \ref{fig:onofftimes}\subref{fig:rise_time} show the recorded waveforms. On the bottom right, the time (in \unit{\milli\s}) between the two markers is calculated. Note that there are visual aliasing artefacts in the figures \ref{fig:onofftimes}\subref{fig:on_time} and  \ref{fig:onofftimes}\subref{fig:off_time}, these are due to the limited resolution of the computer display and are not present in the signal itself.\smallskip
+
+Although Unity is designed in way, that game developers can create games without writing code, it is necessary to create individual purpose game objects from scratch and extend their functionality with scripts. In this project two individual game objects where created to implement the audiometry procedure. The first is the AudioManager, a general purpose object which is responsible for managing all stimuli, audio file assets, calibration files, computation of levels and the playback and control of the AudioMixer. When a game object has public variables, these can be accessed from within the Unity environment, this makes it easy to load files from the assets into the game object. The AudioManager holds a list of all the stimuli, that will be used in the Audiometry, to which audiofiles can be assigned per drag and drop. The same is true for the calibration files of the used hardware. The second object is the Audiometry object, which implements the automated audiometry procedure and exports the measured hearing thresholds to a file.
 
 
-Although Unity is designed in way, that game developers can create games without writing code, it is necessary to create individual purpose game objects from scratch and extend their functionality with scripts. In this project two individual game object where created to implement the audiometry procedure. The first is the "AudioManager", a general purpose object which is responsible for managing all stimuli, audio file assets, calibration files, computation of levels and the playback and control of the audio mixer.
-
-
-
-Mention the restriction of Unity not playing back sounds <-80 dB.
-
+As Unity is a game engine in the first place and many optimisations are done to improve the performance of the software. Due to this, audio playback has some restrictions, which influenced the way this program is implemented. Most importantly the fact, that Unity mutes the playback of all sources below the level of \qty{-80}{\dB} lead to a necessary workaround. In audiometry especially low levels are important and the fact that hearing levels at different frequencies are quite different makes this restriction problematic. 
 
 \subsubsection{Software Archicture}
 \label{chap:software_arch}
