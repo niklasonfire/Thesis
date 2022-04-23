@@ -1,0 +1,58 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%% HEADER                                  %%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+\ProvidesPackage{preamble}
+
+\usepackage[english]{babel} 
+\usepackage{caption} % Für schönere Bildunterschriften
+\usepackage[T1]{fontenc} % Schriftkodierung (Für Sonderzeichen u.a.)
+\usepackage[utf8]{inputenc} % Für die direkte Eingabe von Umlauten im Editor u.a.
+\usepackage{fancyhdr} % Für Kopf- und Fußzeilen
+\usepackage{float}
+% Serifen-Schriften:
+\usepackage{lmodern} % Schriftart "Latin Modern"
+\usepackage{booktabs}
+\usepackage[left=3cm,right=2cm,top=1.5cm,bottom=1cm,includeheadfoot,headsep=1cm,footskip=1cm,textheight=245mm,textwidth=160mm,headheight=14.599pt, heightrounded,]{geometry} % Einrichtung der Seite
+
+\usepackage{graphicx} % Zum Laden von Graphiken
+\graphicspath{{sources/}}
+
+\usepackage{epstopdf}
+
+% Pakete für Tabellen
+\usepackage{tabularx} % Einfache Tabellen
+\usepackage{longtable} % Tabellen als Gleitobjekte (für die Aufteilung bei langen
+%Tabellen über mehrere Seiten)
+\usepackage{multirow} % Für das Verbinden von Zeilen innerhalb einer Tabelle mit
+% \multirow{anzahl}{*}{Text}
+
+% (Zusatz-)Pakete für Formeln
+\usepackage{listings}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{amsfonts}
+% Paket zur Nutzung von Zahlen und SI-Einheiten
+\usepackage{siunitx}
+\sisetup{locale = UK}
+\usepackage{subcaption}
+\usepackage{setspace} % Paket zum Setzen des Zeilenabstandes
+\onehalfspacing % Zeilenabstand auf 1,5-zeilig setzen
+
+% Das Paket "biblatex" für autom.
+% Literaturverzeichnisse:
+\usepackage{csquotes} % Für sprachangepasste Anführungszeichen
+
+\usepackage[block=ragged,backend=bibtex,style=ieee]{biblatex}
+
+\addbibresource{bib/literature.bib}
+
+
+\newcommand{\image}[4]{
+ \begin{figure}[#2]
+   \centering
+   \includegraphics[width=#3\textwidth]{#1}\\
+   \caption{#4}
+   \label{fig:#1}
+ \end{figure}
+}
