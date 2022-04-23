@@ -179,8 +179,6 @@ The goal of the technical verification, was to ensure that the generated digital
 
 \subsubsection{Calibration Procedure Discussion}
 \paragraph{Variations in Position}
-
-
 At higher frequencies, especially \qty{6000}{\Hz}, there was a noticeable level difference depending on the placement of the Audiometer headphones on the EARS. Although close attention was paid to the constant placement of the headphones when they were refitted at one frequency (see chapter \ref{chap:mod_cali}), relatively large deviations in the measured levels were found for both sides. The silicone ears on the test fixture are attached by four screws (figure \ref{fig:ears_closeup}), which where used as reference points, when repositioning the headphones. Furthermore, the headphones were moved slightly when the headphone cushions were placed over the pinna, ensuring that no part of the outer ear is deformed by the headphones.
 
 
@@ -200,12 +198,10 @@ While there is low standard deviation (SD) of about \qtyrange{0.5}{2}{\dB}, in a
 
 The issue of frequency dependent test-retest levels has been the topic of some studies. Most of them conclude, that especially between \qtyrange{4000}{8000}{\Hz} the highest deviations occur. Paquier, Koehl and Jantzem \cite{paquierEffectHeadphonePosition2016} found that the positioning of the headphones on the human pinna can have a large impact on frequency response, as the frequency response described by the headphone transfer function not only depends on the sensitivity at each frequency, but also on the source and input impedance. As the silicone ears of the measurement rig simulate human ears, this effect could be transferable to the used  calibration system. Even for the two most frequently used headphone models in audiometry, Sennheiser HD600 and Telephonics TDH39, they found unreliable hearing thresholds at higher frequencies \qty{>2}{\kilo\Hz}. They also mention that the test-retest reliability was highly individual, thus some participants might be more sensitive to different placements than others. A more technical approach is used by Ruiz et al. \cite{ruizFactorsContributingUncertainty2005}. Part of their measurements involved moving headphones along the horizontal and vertical axes of an ear coupler in steps of \qty{5}{\milli\meter}. Each time HLs at different frequencies were measured and the results show, that the variations in position are more significant at higher frequencies.
 
-\paragraph{Vulnerability of the Gain Stages}\\
-
+\paragraph{Vulnerability of the Gain Stages}
 Care must be taken with the different gain levels. These must always be as they were during calibration in order for the correct level to be produced. Apart from the output level of the software, the Windows system volume affects the audio output level, as well as the potentiometer adjusting the amplification on the USB interface. With the use of a USB device for headphone amplification, which has either a fixed gain or a software controllable gain, this would be less of a problem.
 
 \paragraph{Applicability of Calibration}
-
 Without further experiments, it cannot be said whether the measured values can generally be applied to identical setups. Deviations of identical devices would have to be investigated, in order to be able to make a statement about their inter-device differences. If the application is ported to stand-alone VR devices, such as the Oculus Quest, the transferability of the calibration would only depend on the deviations of one device on the production side. In this project, however, there are more components in the signal chain, which increases the chances of deviations. Furthermore, it is not obvious what closed source operating systems and proprietary hardware drivers do internally, when the system volume is changed. In theory, two systems with the same operating system and drivers for the audio components, should produce the same output, but this should not be assumed without closer examination.
 
 

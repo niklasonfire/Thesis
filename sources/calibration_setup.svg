@@ -31,14 +31,14 @@
      inkscape:snap-bbox="true"
      inkscape:bbox-paths="true"
      inkscape:zoom="0.61822917"
-     inkscape:cx="621.93765"
-     inkscape:cy="520.0337"
+     inkscape:cx="809.57034"
+     inkscape:cy="521.65122"
      inkscape:window-width="1920"
      inkscape:window-height="1013"
      inkscape:window-x="-9"
      inkscape:window-y="-9"
      inkscape:window-maximized="1"
-     inkscape:current-layer="layer1"
+     inkscape:current-layer="g1612"
      inkscape:snap-to-guides="false"
      inkscape:snap-grids="false"
      inkscape:snap-others="true"
@@ -49,6 +49,28 @@
   </sodipodi:namedview>
   <defs
      id="defs2">
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect16632"
+       is_visible="true"
+       lpeversion="1"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect16628"
+       is_visible="true"
+       lpeversion="1"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false" />
     <marker
        style="overflow:visible;"
        id="Arrow2Lend"
@@ -210,6 +232,20 @@
        apply_no_weight="true"
        apply_with_weight="true"
        only_selected="false" />
+    <marker
+       style="overflow:visible"
+       id="Arrow2Lend-9"
+       refX="0"
+       refY="0"
+       orient="auto"
+       inkscape:stockid="Arrow2Lend"
+       inkscape:isstock="true">
+      <path
+         transform="matrix(-1.1,0,0,-1.1,-1.1,0)"
+         d="M 8.7185878,4.0337352 -2.2072895,0.01601326 8.7185884,-4.0017078 c -1.7454984,2.3720609 -1.7354408,5.6174519 -6e-7,8.035443 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:context-stroke;stroke-width:0.625;stroke-linejoin:round"
+         id="path15727-2" />
+    </marker>
   </defs>
   <g
      inkscape:label="Ebene 1"
@@ -269,7 +305,10 @@
     </g>
     <g
        id="g2209"
-       transform="matrix(0.80002619,0,0,0.78814514,1.1122143,-4.3383251)">
+       transform="matrix(0.80002619,0,0,0.78814514,1.1122143,-4.3383251)"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
       <g
          id="g17958"
          style="stroke-width:2;stroke-miterlimit:0;stroke-dasharray:none"
@@ -324,7 +363,10 @@
     </g>
     <g
        id="g2386"
-       transform="translate(41.761595,-39.945874)">
+       transform="translate(-243.2662,-43.369631)"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
       <rect
          style="fill:#ffffff;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
          id="rect1570"
@@ -482,123 +524,122 @@
     <text
        xml:space="preserve"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:10.5833px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.264583"
-       x="461.9856"
-       y="177.19333"
+       x="114.04626"
+       y="98.018944"
        id="text33634"
-       inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
        inkscape:export-xdpi="96"
        inkscape:export-ydpi="96"><tspan
          sodipodi:role="line"
-         x="461.9856"
-         y="177.19333"
+         x="114.04626"
+         y="98.018944"
          id="tspan3444"
-         style="text-align:center;text-anchor:middle">Audiometry</tspan><tspan
+         style="text-align:center;text-anchor:middle">External</tspan><tspan
          sodipodi:role="line"
-         x="461.9856"
-         y="190.42245"
+         x="114.04626"
+         y="111.24807"
          id="tspan3448"
          style="text-align:center;text-anchor:middle">Headphones</tspan></text>
+    <rect
+       style="fill:#ffffff;fill-rule:evenodd;stroke-width:0.264583"
+       id="rect143"
+       width="33.633072"
+       height="72.507469"
+       x="91.258888"
+       y="114.34723"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
     <g
-       id="g10090"
-       transform="translate(-130.24316,62.13641)">
-      <rect
-         style="fill:#ffffff;fill-rule:evenodd;stroke-width:0.264583"
-         id="rect143"
-         width="33.633072"
-         height="72.507469"
-         x="221.50204"
-         y="52.210819"
-         inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
-         inkscape:export-xdpi="96"
-         inkscape:export-ydpi="96" />
-      <g
-         id="g3863-9"
-         style="stroke-width:2;stroke-miterlimit:0;stroke-dasharray:none"
-         inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
-         inkscape:export-xdpi="96"
-         inkscape:export-ydpi="96"
-         transform="matrix(1.5582537,0,0,1.5035462,-279.22282,-231.58399)">
-        <path
-           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
-           id="path3538-9"
-           sodipodi:type="arc"
-           sodipodi:cx="335.69958"
-           sodipodi:cy="230.91232"
-           sodipodi:rx="23.807241"
-           sodipodi:ry="33.853134"
-           sodipodi:start="3.1415927"
-           sodipodi:end="6.2831853"
-           sodipodi:arc-type="arc"
-           sodipodi:open="true"
-           d="m 311.89234,230.91232 a 23.807241,33.853134 0 0 1 23.80724,-33.85313 23.807241,33.853134 0 0 1 23.80725,33.85313" />
-        <path
-           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
-           id="path3562-3"
-           sodipodi:type="arc"
-           sodipodi:cx="230.81363"
-           sodipodi:cy="-357.1875"
-           sodipodi:rx="10.883061"
-           sodipodi:ry="7.9182086"
-           sodipodi:start="3.1415927"
-           sodipodi:end="0"
-           sodipodi:open="true"
-           sodipodi:arc-type="chord"
-           transform="rotate(90)"
-           d="m 219.93057,-357.1875 a 10.883061,7.9182086 0 0 1 10.88306,-7.91821 10.883061,7.9182086 0 0 1 10.88306,7.91821 z" />
-        <path
-           style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
-           id="path3858-1"
-           sodipodi:type="arc"
-           sodipodi:cx="230.81363"
-           sodipodi:cy="314.85416"
-           sodipodi:rx="10.883061"
-           sodipodi:ry="8.8071737"
-           sodipodi:start="3.1415927"
-           sodipodi:end="0"
-           sodipodi:open="true"
-           sodipodi:arc-type="chord"
-           transform="matrix(0,1,1,0,0,0)"
-           d="m 219.93057,314.85416 a 10.883061,8.8071737 0 0 1 10.88306,-8.80718 10.883061,8.8071737 0 0 1 10.88306,8.80718 z" />
-      </g>
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.8059px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.345148"
-         x="237.01181"
-         y="55.735474"
-         id="text33634-7"
-         inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
-         inkscape:export-xdpi="96"
-         inkscape:export-ydpi="96"
-         transform="scale(1.0276808,0.97306478)"><tspan
-           sodipodi:role="line"
-           x="237.01181"
-           y="55.735474"
-           id="tspan3448-2"
-           style="text-align:center;text-anchor:middle;stroke-width:0.345148">Audiometer</tspan></text>
-      <text
-         xml:space="preserve"
-         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.8059px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.345148"
-         x="237.39406"
-         y="180.10393"
-         id="text33634-7-5"
-         inkscape:export-filename="/home/niklas/Studium/Bachelor/Thesis/sources/hardware_setup.png"
-         inkscape:export-xdpi="96"
-         inkscape:export-ydpi="96"
-         transform="scale(1.0276808,0.97306478)"><tspan
-           sodipodi:role="line"
-           x="237.39406"
-           y="180.10393"
-           id="tspan3448-2-1"
-           style="text-align:center;text-anchor:middle;stroke-width:0.345148">Measurement </tspan><tspan
-           sodipodi:role="line"
-           x="237.39406"
-           y="197.3613"
-           style="text-align:center;text-anchor:middle;stroke-width:0.345148"
-           id="tspan10871">Fixture</tspan></text>
+       id="g3863-9"
+       style="stroke-width:2;stroke-miterlimit:0;stroke-dasharray:none"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"
+       transform="matrix(1.5582537,0,0,1.5035462,-409.89395,-170.73149)">
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path3538-9"
+         sodipodi:type="arc"
+         sodipodi:cx="335.69958"
+         sodipodi:cy="230.91232"
+         sodipodi:rx="23.807241"
+         sodipodi:ry="33.853134"
+         sodipodi:start="3.1415927"
+         sodipodi:end="6.2831853"
+         sodipodi:arc-type="arc"
+         sodipodi:open="true"
+         d="m 311.89234,230.91232 a 23.807241,33.853134 0 0 1 23.80724,-33.85313 23.807241,33.853134 0 0 1 23.80725,33.85313" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path3562-3"
+         sodipodi:type="arc"
+         sodipodi:cx="230.81363"
+         sodipodi:cy="-357.1875"
+         sodipodi:rx="10.883061"
+         sodipodi:ry="7.9182086"
+         sodipodi:start="3.1415927"
+         sodipodi:end="0"
+         sodipodi:open="true"
+         sodipodi:arc-type="chord"
+         transform="rotate(90)"
+         d="m 219.93057,-357.1875 a 10.883061,7.9182086 0 0 1 10.88306,-7.91821 10.883061,7.9182086 0 0 1 10.88306,7.91821 z" />
+      <path
+         style="fill:#ffffff;fill-opacity:1;stroke:#000000;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:0;stroke-dasharray:none;stroke-opacity:1;paint-order:stroke markers fill"
+         id="path3858-1"
+         sodipodi:type="arc"
+         sodipodi:cx="230.81363"
+         sodipodi:cy="314.85416"
+         sodipodi:rx="10.883061"
+         sodipodi:ry="8.8071737"
+         sodipodi:start="3.1415927"
+         sodipodi:end="0"
+         sodipodi:open="true"
+         sodipodi:arc-type="chord"
+         transform="matrix(0,1,1,0,0,0)"
+         d="m 219.93057,314.85416 a 10.883061,8.8071737 0 0 1 10.88306,-8.80718 10.883061,8.8071737 0 0 1 10.88306,8.80718 z" />
     </g>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:13.8059px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.345148"
+       x="442.59766"
+       y="37.346237"
+       id="text33634-7"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part1.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"
+       transform="scale(1.0276808,0.97306478)"><tspan
+         sodipodi:role="line"
+         x="442.59766"
+         y="37.346237"
+         id="tspan3448-2"
+         style="text-align:center;text-anchor:middle;stroke-width:0.345148">Audiometer</tspan></text>
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:9.63033px;line-height:1.25;font-family:sans-serif;-inkscape-font-specification:'sans-serif, Normal';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;fill:#000000;fill-opacity:1;stroke:none;stroke-width:0.345148"
+       x="110.92587"
+       y="255.05043"
+       id="text33634-7-5"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96"
+       transform="scale(1.0297217,0.97113619)"><tspan
+         sodipodi:role="line"
+         x="110.92587"
+         y="255.05043"
+         id="tspan3448-2-1"
+         style="text-align:center;text-anchor:middle;stroke-width:0.345148">Measurement </tspan><tspan
+         sodipodi:role="line"
+         x="110.92587"
+         y="267.08832"
+         style="text-align:center;text-anchor:middle;stroke-width:0.345148"
+         id="tspan10871">Fixture</tspan></text>
     <g
        id="g2200"
-       transform="matrix(1.2114483,0,0,1.1609183,-10.206345,89.285974)">
+       transform="matrix(1.2114483,0,0,1.1609183,-10.689616,87.146126)"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
       <ellipse
          style="fill:none;stroke:#000000;stroke-width:0.665;stroke-miterlimit:4;stroke-dasharray:none"
          id="path890"
@@ -674,82 +715,162 @@
     </g>
     <path
        style="fill:none;stroke:#000000;stroke-width:1.06251;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
-       d="m 117.67808,202.883 c 25.54508,11.48706 51.08952,22.97384 66.30118,25.97279 15.21166,2.99895 20.09112,-2.48952 23.22442,-11.01451 3.13331,-8.525 4.52008,-20.08652 5.21353,-41.95356 0.69345,-21.86704 0.69345,-54.03813 0.69345,-86.21082"
+       d="m 117.66456,209.4442 c 13.39947,11.44146 26.79844,22.88249 44.12236,26.05565 17.32393,3.17316 38.57255,-1.92101 49.98729,-10.58476 11.41474,-8.66374 12.99406,-20.89717 13.7838,-44.03503 0.78973,-23.13786 0.78973,-57.17861 0.78973,-91.221049"
        id="path12593"
-       inkscape:original-d="m 117.67808,202.883 c 25.54503,11.48718 51.08946,22.97396 76.63328,34.46031 4.87983,-5.48833 9.7593,-10.97679 14.63891,-16.46599 1.38711,-11.56099 2.77389,-23.12251 4.16039,-34.68514 3e-4,-32.1715 3e-4,-64.34259 0,-96.51528"
+       inkscape:original-d="m 117.66456,209.4442 c 13.39945,11.44148 26.79842,22.88251 40.19698,34.32315 21.24938,-5.09403 42.49801,-10.1882 63.74815,-15.28307 1.5797,-12.23287 3.15904,-24.4663 4.73805,-36.7009 3.4e-4,-34.04118 3.4e-4,-68.08193 0,-102.124369"
        inkscape:path-effect="#path-effect12595"
-       sodipodi:nodetypes="ccccc" />
+       sodipodi:nodetypes="ccccc"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
     <g
        id="g1612"
-       transform="matrix(1.2711835,0,0,1.2978459,176.40571,-156.63331)">
+       transform="matrix(1.2711835,0,0,1.2978459,176.40571,-156.63331)"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part1.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96">
       <rect
          style="fill:none;stroke:#000000;stroke-width:0.3;stroke-miterlimit:4;stroke-dasharray:none"
          id="rect1069"
          width="42.333332"
          height="21.166666"
          x="52.916664"
-         y="156.10417" />
+         y="156.10417"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
       <path
          style="fill:none;stroke:#000000;stroke-width:0.065;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="M 52.916666,158.75 H 95.249999"
-         id="path1184" />
+         id="path1184"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
       <path
          style="fill:none;stroke:#000000;stroke-width:0.065;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="M 95.249999,162.71875 H 52.916666"
-         id="path1186" />
+         id="path1186"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
       <path
          style="fill:none;stroke:#000000;stroke-width:0.065;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="M 52.916666,166.6875 H 95.249999"
-         id="path1188" />
+         id="path1188"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
       <path
          style="fill:none;stroke:#000000;stroke-width:0.065;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="M 95.249999,170.65625 H 52.916666"
-         id="path1190" />
+         id="path1190"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
       <path
          style="fill:none;stroke:#000000;stroke-width:0.065;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="M 52.916666,174.625 H 95.249999"
-         id="path1192" />
+         id="path1192"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
       <path
          style="fill:none;stroke:#000000;stroke-width:0.065;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="m 56.885416,156.10416 v 21.16667"
-         id="path1307" />
+         id="path1307"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
       <path
          style="fill:none;stroke:#000000;stroke-width:0.065;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="m 62.177083,156.10416 v 21.16667"
-         id="path1309" />
+         id="path1309"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
       <path
          style="fill:none;stroke:#000000;stroke-width:0.065;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="M 67.468749,177.27083 V 156.10416"
-         id="path1311" />
+         id="path1311"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
       <path
          style="fill:none;stroke:#000000;stroke-width:0.065;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="m 72.760416,156.10416 v 21.16667"
-         id="path1313" />
+         id="path1313"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
       <path
          style="fill:none;stroke:#000000;stroke-width:0.065;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="M 78.052082,177.27083 V 156.10416"
-         id="path1315" />
+         id="path1315"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
       <path
          style="fill:none;stroke:#000000;stroke-width:0.065;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="m 83.343749,156.10416 v 21.16667"
-         id="path1317" />
+         id="path1317"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
       <path
          style="fill:none;stroke:#000000;stroke-width:0.065;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
          d="M 88.635416,177.27083 V 156.10416"
-         id="path1319" />
+         id="path1319"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
       <path
          style="fill:none;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
-         d="m 95.281958,163.13994 c -1.322916,1.32292 -2.645834,2.64583 -4.409784,3.96879 -1.76395,1.32295 -3.968767,2.64584 -5.512272,3.30728 -1.543504,0.66143 -2.425432,0.66143 -3.748366,0.66143 -1.322933,0 -3.086786,0 -4.409682,-0.66163 -1.322896,-0.66162 -2.204822,-1.98451 -3.968743,-2.42531 -1.76392,-0.44079 -4.409701,1.7e-4 -6.835095,0.22064 -2.425394,0.22047 -4.630212,0.22047 -6.394135,-0.22061 -1.763923,-0.44109 -3.086815,-1.32301 -4.189154,-3.08699 -1.102339,-1.76397 -1.984266,-4.40975 -2.866102,-7.05526"
+         d="m 95.281958,171.35576 c -1.322916,-1.32292 -2.645834,-2.64583 -4.409784,-3.96879 -1.76395,-1.32295 -3.968767,-2.64584 -5.512272,-3.30728 -1.543504,-0.66143 -2.425432,-0.66143 -3.748366,-0.66143 -1.322933,0 -3.086786,0 -4.409682,0.66163 -1.322896,0.66162 -2.204822,1.98451 -3.968743,2.42531 -1.76392,0.44079 -4.409701,-1.7e-4 -6.835095,-0.22064 -2.425394,-0.22047 -4.630212,-0.22047 -6.394135,0.22061 -1.763923,0.44109 -3.086815,1.32301 -4.189154,3.08699 -1.102339,1.76397 -1.984266,4.40975 -2.866102,7.05526"
          id="path1514"
          inkscape:path-effect="#path-effect1516"
-         inkscape:original-d="m 95.281958,163.13994 c -1.323181,1.32265 -2.646098,2.64557 -3.96875,3.96875 -2.20517,1.32268 -4.409988,2.64557 -6.614583,3.96875 -0.882227,-2.6e-4 -1.764155,-2.6e-4 -2.645833,0 -1.764189,-2.6e-4 -3.528042,-2.6e-4 -5.291667,0 -0.882227,-1.32321 -1.764154,-2.6461 -2.645833,-3.96875 -2.646151,0.44072 -5.291932,0.88168 -7.9375,1.32292 -2.20517,-2.7e-4 -4.409988,-2.7e-4 -6.614584,0 -1.323207,-0.88223 -2.646097,-1.76416 -3.96875,-2.64583 -0.882226,-2.64616 -1.764154,-5.29194 -2.645833,-7.9375" />
+         inkscape:original-d="m 95.281958,171.35576 c -1.323181,-1.32265 -2.646098,-2.64557 -3.96875,-3.96875 -2.20517,-1.32268 -4.409988,-2.64557 -6.614583,-3.96875 -0.882227,2.6e-4 -1.764155,2.6e-4 -2.645833,0 -1.764189,2.6e-4 -3.528042,2.6e-4 -5.291667,0 -0.882227,1.32321 -1.764154,2.6461 -2.645833,3.96875 -2.646151,-0.44072 -5.291932,-0.88168 -7.9375,-1.32292 -2.20517,2.7e-4 -4.409988,2.7e-4 -6.614584,0 -1.323207,0.88223 -2.646097,1.76416 -3.96875,2.64583 -0.882226,2.64616 -1.764154,5.29194 -2.645833,7.9375"
+         inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+         inkscape:export-xdpi="96"
+         inkscape:export-ydpi="96" />
     </g>
     <path
        style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.864999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Lend)"
-       d="m 146.98322,204.71102 30.45139,14.19906"
+       d="m 236.26433,162.08102 -0.29604,-33.59781"
        id="path15624"
        sodipodi:nodetypes="cc"
-       inkscape:transform-center-x="-0.93663445"
-       inkscape:transform-center-y="1.3390401" />
+       inkscape:transform-center-x="-0.80526945"
+       inkscape:transform-center-y="-1.4219149"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <path
+       style="fill:#000000;fill-opacity:1;stroke:#000000;stroke-width:0.864999;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1;marker-end:url(#Arrow2Lend-9)"
+       d="m 200.09163,146.82044 -0.29604,33.59781"
+       id="path15624-7"
+       sodipodi:nodetypes="cc"
+       inkscape:transform-center-x="-0.80526945"
+       inkscape:transform-center-y="1.421917"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:0.665;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+       d="m 208.42123,130.95872 c 0.57063,14.97921 1.14126,29.95815 0.2781,43.46277 -0.86316,13.50461 -3.15991,25.53428 -7.86752,31.5972 -4.7076,6.06291 -11.82581,6.15858 -19.66491,6.20643 -7.83909,0.0478 -16.39832,0.0478 -21.81927,-0.16613 -5.42095,-0.21396 -7.70341,-0.64192 -8.70216,-5.6349 -0.99875,-4.99297 -0.71344,-14.55077 -0.42812,-24.10901"
+       id="path16626"
+       inkscape:path-effect="#path-effect16628"
+       inkscape:original-d="m 208.42123,130.95872 c 0.57089,14.9792 1.14151,29.95814 1.71187,44.93681 -2.29662,12.03063 -4.59338,24.0603 -6.89053,36.09039 -7.11836,0.096 -14.23657,0.19162 -21.35546,0.28704 -8.5593,2.6e-4 -17.11853,2.6e-4 -25.67818,-1e-5 -2.28229,-0.42771 -4.56475,-0.85567 -6.84752,-1.28391 0.28559,-9.55791 0.57089,-19.11571 0.85594,-28.67396"
+       sodipodi:nodetypes="ccccccc"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <path
+       style="fill:none;stroke:#000000;stroke-width:1.065;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1;stroke-miterlimit:4;stroke-dasharray:none"
+       d="m 211.84498,90.3016 c 0,6.277152 0,12.55404 -3.49503,16.04899 -3.49504,3.49495 -10.48508,4.20822 -16.40536,4.49354 -5.92027,0.28533 -10.77049,0.14267 -13.12446,1.64073 -2.35396,1.49806 -2.2113,4.63645 -2.06866,7.77462"
+       id="path16630"
+       inkscape:path-effect="#path-effect16632"
+       inkscape:original-d="m 211.84498,90.3016 c 2.7e-4,6.277152 2.7e-4,12.55404 0,18.83067 -6.99004,0.71356 -13.98008,1.42682 -20.97051,2.13984 -4.85016,-0.14239 -9.70038,-0.28505 -14.55097,-0.42797 0.14293,3.13877 0.28558,6.27716 0.42797,9.41534"
+       inkscape:export-filename="C:\Users\nikla\Studium\Bachelor\Thesis\sources\cal_part2.png"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
   </g>
 </svg>
