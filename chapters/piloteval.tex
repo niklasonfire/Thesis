@@ -1,20 +1,68 @@
 % !TEX root = ../main.tex
 
-Part of the project is a pilot evaluation, to ensure that the proposed system works as expected. The pilot study was designed as a repeated measurement, as every participant, had to conduct four tests in different conditions. The goal, is to show, that no significant difference can be found between the reference (professional Audiometer) and the proposed system. Not only, the HMD with the Focusrite Scarlett 2i2 interface and Beyerdynamic DT770 headphones where tested, but also only the headphones with interface and even the HMD with integrated speakers.
+Part of the project is a pilot evaluation, to ensure that the proposed system works as expected. The pilot study was designed as a repeated measurement, as every participant had to conduct four tests in different conditions. The goal, is to show, that no significant difference can be found between the reference (professional Audiometer) and the proposed system. Not only, the HMD with Focusrite Scarlett 2i2 interface and Beyerdynamic DT770 headphones where tested, but also only the headphones with interface and even the HMD with integrated speakers.
 
 
-\subsubsection{Study Design}\label{chap:study_design}
+\subsection{Study Design}\label{chap:study_design}
 
 The question to answer is, if there are any differences between an automated audiometry conducted with a professional Audiometer and an automated audiometry in a VR environment with consumer grade equipment. If the modified calibration process and software implementation were done correct, no significant differences should be noticeable and the deviations between conditions should not exceed the usual intra-rater differences.
 
-The evaluation will be conducted as a pilot study. The Cambridge Dictionary of Statistics defines a pilot study as "a small scale investigation carried out before the main study primarily to gain information and to identify problems relevant to the study proper" \cite{everittCambridgeDictionaryStatistics}. The results of the pilot evaluation should be informative and focus on the feasibility of the project proposal. Although, the necessary sample size usually depends on different factors like study design or the field of study, a sample size calculation is generally not required \cite{thabaneTutorialPilotStudies2010}. Different sources name \qtyrange{10}{40} samples as a rule of thumb \cite{whiteheadEstimatingSampleSize2016}. 
+The evaluation will be conducted as a pilot study. The Cambridge Dictionary of Statistics defines a pilot study as "a small scale investigation carried out before the main study primarily to gain information and to identify problems relevant to the study proper" \cite{everittCambridgeDictionaryStatistics}. The results of the pilot evaluation should be informative and focus on the feasibility of the project proposal. Although, the necessary sample size usually depends on different factors like study design or the field of study, a sample size calculation is generally not required \cite{thabaneTutorialPilotStudies2010}. Different sources name 10 to 40 samples as a rule of thumb \cite{whiteheadEstimatingSampleSize2016}. Ultimately the sample size should be sufficient for a statistical statement.
+
+
+
+\subsubsection{Participants}
+
+% Wer hat teilgenommen. Wieviele. Statistische Verteilung d. Personen. Hintergründe.
+A total of eleven people (4 female, 7 male) participated in the pilot evaluation. Two participants were over 60 years old, the rest between 30 and 40 years old. Except for one participant (tinnitus), no hearing issues were known. Four of the participants have a background in acoustics or related fields of engineering. All participants took part voluntarily and can derive no direct benefit from the outcome of the pilot study.
+
+
+
+\subsubsection{Setup}
+
+% Konditionen beschreiben, Warum, was ist der Sinn jeder einzelnen
+% Wo fand der test statt
+% Wie war er aufgebaut, wie lief ein test pro person ab? Einweisung, pausen
+% Was wurde während der Tests gemacht, damit die Kopfhörer richtig sitzen usw.
+% Welche Daten wurden generiert und wie wurden diese ausgewertet.
+
+
+Four test conditions were defined that each participant had to complete, see table \ref{enum:testconditions}. The first condition was used as a comparison for the other conditions. Here an audiometry was done with a professional audiometer, as it would be done by at a occupational investigation. Condition 2 is an audiometry made with the full Playback System 1. This means that the participant wore the HMD and was in VR, the acoustic stimuli were presented via the audio interface and the external headphones and the response was given by means of the VR controller. This is the playback setup planned at the beginning of the project. In order to exclude the possibility that the participants' performance was influenced by the virtual environment or lack of experience with it, condition 3 was included in the pilot study. Here, audiometry was performed with the same hardware setup as in condition 2, except that the HMD was not worn. The response was given via the same controller and the stimuli were played back via the same signal chain. In the last condition, audiometry was performed using the HMD's built-in headphones. Here, the participant was again in the virtual environment and the response was also given with the VR controller. On the one hand, it can be shown that the calibration process can also be applied to other playback devices and, on the other hand, whether lower-quality playback devices are also suitable for performing the audiometry adequately. Each participant completed the conditions in random order to counteract the effects of fatigue or learning.
+
+
+This was ensured by a custom Python application that uses an Excel table as a database and generates an ID for each participant, querying age, gender and information about known hearing impairments. Afterwards, the order of the conditions randomised. While the software of the Audiometer exports the results as an XML file, the Unity application exports the results of each audiometry as a plain text file. Results of each condition, were collected in the same Excel table, the Python application saves the participant information in.
+
+As described in chapter \ref{chap:audiometry_reliability}, the result of an audiometry can strongly depend on the ambient noise. For this reason, the pilot study was conducted in the anechoic room of the TH Köln. There it is ensured that inter-condition differences are not due to ambient noise. Another advantage is that possible noise from the PC is less prominent. This was further prevented by soundproofing the PC. Ideally, the PC would be outside the anechoic room, but this is not possible due to the tethered HMD.
+
+The audiometry in each condition included seven frequencies (\qtylist[list-units=single]{250;500;1000;2000;4000;6000;8000}{\Hz}), each participant was presented at the beginning with a stimulus at \qty{1000}{\Hz} at sufficient volume and could experience the behaviour when the reaction button was pressed. In addition, an informative interview was conducted before the start, asking about the experience with audiometry and with virtual environments. The test procedure was then explained and it was pointed out that there were no right or wrong answer options. There was the opportunity to take short breaks between each test condition. With the help of each participant, great care was taken, that the headphones have a good fit on the head. The supervisor puts the headphones on the participants head and checks that no part of the pinna is touching. The participant can then move the headphones horizontally and vertically to ensure that they are as centred as possible. Images of the fit are attached in Appendix \ref{appendix:headphone_fit}. A run-through of the experiment, including preliminary interview and test run, took about one hour per participant.
+
+
+\begin{table}[]
+\centering
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}ll@{}}
+\toprule
+Condition & Setup                                                \\ \midrule
+1         & Audiometer with Audiometry Headphones                \\
+2         & VR Implementation with HMD and Beyerdynamic DT770    \\
+3         & VR Implementation without HMD and Beyerdynamic DT770 \\
+4         & VR Implementation with HMD and Integrated Headphones \\ \bottomrule
+\end{tabular}%
+}
+\caption{The four conditions under test.}
+\label{table:conditions}
+\end{table}
 
 
 
 
-\subsubsection{Program Usage}\label{chap:usage}
 
-\subsubsection{Statistical Analysis}\label{chap:statistics}
+
+%\subsection{Program Usage}\label{chap:usage}
+
+\subsection{Statistical Analysis}\label{chap:statistics}
+
+
 
 
 
