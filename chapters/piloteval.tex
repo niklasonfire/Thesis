@@ -1,6 +1,6 @@
 % !TEX root = ../main.tex
 
-Part of the project is a pilot evaluation, to ensure that the proposed system works as expected. The pilot study was designed as a repeated measurement, as every participant had to conduct four tests in different conditions. The goal, is to show, that no significant difference can be found between the reference (professional Audiometer) and the proposed system. Not only, the HMD with Focusrite Scarlett 2i2 interface and Beyerdynamic DT770 headphones where tested, but also only the headphones with interface and even the HMD with integrated speakers.
+Part of the project is a pilot evaluation, to ensure that the proposed system works as expected. The pilot study was designed as a repeated measurement, as every participant had to conduct four tests in different conditions. The hypothesis is, that no significant difference can be found between the reference (professional Audiometer) and the proposed system. Not only, the HMD with Focusrite Scarlett 2i2 interface and Beyerdynamic DT770 headphones where tested, but also only the headphones with interface and even the HMD with integrated speakers.
 
 
 \subsection{Study Design}\label{chap:study_design}
@@ -54,13 +54,61 @@ Condition & Setup                                                \\ \midrule
 \end{table}
 
 
+\subsection{Data Analysis}\label{chap:data_analysis}
+% alle daten pro teilnehmer gesammelt, excel xml text
+% Audiogramm erstellt aller kondition, für visuelle inspektion
+% Beispielaudiogramm
+% mittl. abweichung aller testkonditionen pro frequenz
+% betrachtung der gesamt werte (Abweichung)
 
+
+After a participant had finished, the measured values of the individual conditions were collected and saved in an Excel document. A visual check of the measured values was made by creating an audiogram including all conditions. This is a good way of showing how strongly the curves are related or deviate from each other.
+
+In figure \ref{fig:audiograms02} the measurement results of two participants are shown. The upper part shows a curve of HLs with no obvious dips or notches, the deviations between the conditions are between 5 and 10 \unit{\Hz}. Noticeable is the frequency \qty{6000}{\Hz}, here the reference condition 1 is clearly below those of the proposed system. This deviation is also noticeable when looking at the entire measured values and was already discussed in chapter \ref{chap:calibration_discussion} at its origin. In the lower part of figure \ref{fig:audiograms02} one can see the audiograms of another participant. Here the general hearing level is higher and especially in the frequencies \qtyrange{4000}{8000}{\Hz} the participant needs a much higher stimuli level to reach hearing threshold. In this example, it is easy to see that the entire system represents the participant's general hearing behaviour well. Positive and negative trends are reliably represented. Here too, however, the deviation is found at \qty{6000}{\Hz}.
+
+The absolute average deviation from condition 1 can be seen in figure \ref{fig:abs_deviation}. For this, the absolute mean value was formed over the difference of the conditions \numrange{2}{4} from condition 1. Here it becomes clear that the differences between the conditions are relatively small on average and below the accepted inter-rater differences, except for \qty{6}{\kilo\Hz}. Note that in one condition only steps of \qty{5}{\dB} are possible, thus a difference of \qty{5}{\dB} can be seen, as difference of one HL.
+
+
+
+
+\begin{figure}[t]
+  \centering
+\begin{subfigure}{0.9\textwidth}
+    \includegraphics[width=\textwidth]{audiograms0}
+
+    \label{fig:audiogram0}
+\end{subfigure}
+
+%\smallskip\hline\smallskip
+
+\begin{subfigure}{0.9\textwidth}
+    \includegraphics[width=\textwidth]{audiograms2}
+
+    \label{fig:audiogram2}
+\end{subfigure}
+
+  \caption{Top: Audiograms for left and right ear in all conditions of one participant with no hearing issues. Bottom: Audiogram of another participant with overall reduced hearing abilities, especially in the range \qtyrange{4000}{8000}{\Hz}.}
+  \label{fig:audiograms02}
+\end{figure}
+
+\image{abs_deviation}{H}{.7}{Absolute mean differences of conditions \numrange{2}{4} from condition 1.}
 
 
 
 %\subsection{Program Usage}\label{chap:usage}
 
 \subsection{Statistical Analysis}\label{chap:statistics}
+
+
+% vorraussetzungen beschreiben und bewerten
+% Frequenz und condition sind faktoren
+% nullhypothese ist gleichheit
+% condition > 5% -> kein beweis für ungleichheit
+% Tabellen
+% weitere auswertung: correlation
+
+
+For the statistical analysis a two-factor repeated measures ANOVA was chosen. The dependent variable is the hearing threshold, frequency and condition are the within-subject factors. The null hypothesis of the ANOVA is that there are no differences between the levels of the factors. For the pilot study, the expectation is that there will be no significant difference in the conditions, but there will be in the frequencies. Since some test participants have different hearing levels depending on the frequency, the statistical p-value should lie outside the confidence interval (CI).
 
 
 
