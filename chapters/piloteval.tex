@@ -64,14 +64,8 @@ Condition & Setup                                                \\ \midrule
 
 After a participant had finished, the measured values of the individual conditions were collected and saved in an Excel document. A visual check of the measured values was made by creating an audiogram including all conditions. This is a good way of showing how strongly the curves are related or deviate from each other.
 
-In figure \ref{fig:audiograms02} the measurement results of two participants are shown. The upper part shows a curve of HLs with no obvious dips or notches, the deviations between the conditions are between 5 and 10 \unit{\Hz}. Noticeable is the frequency \qty{6000}{\Hz}, here the reference condition 1 is clearly below those of the proposed system. This deviation is also noticeable when looking at the entire measured values and was already discussed in chapter \ref{chap:calibration_discussion} at its origin. In the lower part of figure \ref{fig:audiograms02} one can see the audiograms of another participant. Here the general hearing level is higher and especially in the frequencies \qtyrange{4000}{8000}{\Hz} the participant needs a much higher stimuli level to reach hearing threshold. In this example, it is easy to see that the entire system represents the participant's general hearing behaviour well. Positive and negative trends are reliably represented. Here too, however, the deviation is found at \qty{6000}{\Hz}.
 
-The absolute average deviation from condition 1 can be seen in figure \ref{fig:abs_deviation}. For this, the absolute mean value was formed over the difference of the conditions \numrange{2}{4} from condition 1. Here it becomes clear that the differences between the conditions are relatively small on average and below the accepted inter-rater differences, except for \qty{6}{\kilo\Hz}. Note that in one condition only steps of \qty{5}{\dB} are possible, thus a difference of \qty{5}{\dB} can be seen, as difference of one HL.
-
-
-
-
-\begin{figure}[t]
+\begin{figure}[h]
   \centering
 \begin{subfigure}{0.9\textwidth}
     \includegraphics[width=\textwidth]{audiograms0}
@@ -91,7 +85,36 @@ The absolute average deviation from condition 1 can be seen in figure \ref{fig:a
   \label{fig:audiograms02}
 \end{figure}
 
+In figure \ref{fig:audiograms02} the measurement results of two participants are shown. The upper part shows a curve of HLs with no obvious dips or notches, the deviations between the conditions are between 5 and 10 \unit{\Hz}. Noticeable is the frequency \qty{6000}{\Hz}, here the reference condition 1 is clearly below those of the proposed system. This deviation is also noticeable when looking at the entire measured values and was already discussed in chapter \ref{chap:calibration_discussion} at its origin. In the lower part of figure \ref{fig:audiograms02} one can see the audiograms of another participant. Here the general hearing level is higher and especially in the frequencies \qtyrange{4000}{8000}{\Hz} the participant needs a much higher stimuli level to reach hearing threshold. In this example, it is easy to see that the entire system represents the participant's general hearing behaviour well. Positive and negative trends are reliably represented. Here too, however, the deviation is found at \qty{6000}{\Hz}. If the participant has a pronounced hearing curve, this can be seen in a correlation close to 1. However,  for relatively smooth hearing curves, correlation is not significant, thus this value has no meaning here, see table \ref{table:corr_example}.
+
+\begin{table}[h]
+\centering
+
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Conditions &      & 0-1     & 0-2     & 0-3     \\ \midrule
+
+  &      &   \textbf{ Participant 0 }         &         \\
+             & Correlation & -0.59   & -0.48   & -0.31   \\
+             & Significance & 0.15    & 0.27    & 0.49    \\\midrule
+ &      &     \textbf{ Participant 1 }   &         &         \\
+
+             & Correlation & 0.98    & 0.97    & 0.97    \\
+             & Significance & <0.001 & <0.001 & <0.001 \\ \bottomrule
+\end{tabular}
+
+\caption{Correlation of conditions \numrange{1}{3} against condition 0. Exemplary for two participants. Significance is high, when the auditory level is not flat.}
+\label{table:corr_example}
+\end{table}
+
+
+The absolute average deviation from condition 1 can be seen in figure \ref{fig:abs_deviation}. For this, the absolute mean value was formed over the difference of the conditions \numrange{2}{4} from condition 1. Here it becomes clear that the differences between the conditions are relatively small on average and below the accepted inter-rater differences, except for \qty{6}{\kilo\Hz}. Note that in one condition only steps of \qty{5}{\dB} are possible, thus a difference of \qty{5}{\dB} can be seen, as difference of one HL.
+
+
 \image{abs_deviation}{H}{.7}{Absolute mean differences of conditions \numrange{2}{4} from condition 1.}
+
+
+
 
 
 
@@ -108,7 +131,7 @@ The absolute average deviation from condition 1 can be seen in figure \ref{fig:a
 % weitere auswertung: correlation
 
 
-For the statistical analysis a two-factor repeated measures ANOVA was chosen. The dependent variable is the hearing threshold, frequency and condition are the within-subject factors. The null hypothesis of the ANOVA is that there are no differences between the levels of the factors. For the pilot study, the expectation is that there will be no significant difference in the conditions, but there will be in the frequencies. Since some test participants have different hearing levels depending on the frequency, the statistical p-value should lie outside the confidence interval (CI).
+For the statistical analysis a two-factor repeated measures ANOVA was chosen. The dependent variable is the hearing threshold, frequency and condition are the within-subject factors. The null hypothesis of the ANOVA is that there are no differences between the levels of the factors. For the pilot study, the expectation is that there will be no significant difference in the conditions, but there will be in the frequencies. A precondition for the two-way repeated measures ANOVA to is sphericity of the data, which is tested with a Mauchly-Test [Left ear p=0.71, Right ear p=0.052]. 
 
 
 
