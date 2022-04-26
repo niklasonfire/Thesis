@@ -1,3 +1,71 @@
 % !TEX root = ../main.tex
 
-Here the results of the pilot study will be presented and discussed.
+Figure \ref{fig:box_condition} shows graphically, that the mean listening levels of the different conditions are close to each other. The mean values, marked with a cross, hardly differ from each other and the median is the same for all conditions [median=5].
+
+
+The hypothesis that there are no differences between the conditions is supported by the result of the two-way repeated measures ANOVA. With regard to the condition, no within-subjects effects [Right $p=0.5$; Left $p=0.27$] are detectable in this test. The results of the within-subject effects are shown in figure \ref{fig:anova_results}. In hypothesis testing the null hypothesis can never be accepted, instead the test failed to reject the hypothesis. In other words, based on the analysis of variance, this study can not prove, that there is no difference between conditions. Only if the nullhypothesis has to be rejected, there is enough evidence, that there is a difference between the conditions. To support the null hypothesis a bayesian repeated measured ANOVA was performed on the data and the bayes factor $BF_{01}$ supports the null hypothesis [$BF_{01}=11.92$].
+
+In chapter \ref{chap:data_analysis} the visible correlation of the data was mentioned. Table \ref{table:correlation_all} shows that, for the combined data set over all participants, there is high and significant correlation between conditions.
+
+\image{box_condition}{h}{0.7}{Hearing Levels summarized per condition.}
+
+\begin{figure}[h]
+  \centering
+\begin{subfigure}{0.9\textwidth}
+    \includegraphics[width=\textwidth]{anova_L}
+\end{subfigure}
+
+%\smallskip\hline\smallskip
+
+\begin{subfigure}{0.9\textwidth}
+    \includegraphics[width=\textwidth]{anova_R}
+
+
+\end{subfigure}
+
+  \caption{Analysis of variances shows no evidence for differences between conditions.}
+  \label{fig:anova_results}
+\end{figure}
+
+\begin{table}[h]
+\centering
+\begin{tabular}{@{}lllll@{}}
+\toprule
+Correlation Matrix                                 &             &             &             &             \\ \midrule
+                                                   & Condition 1 & Condition 2 & Condition 3 & Condition 4 \\ \midrule
+Condition 1                                        & 1           &             &             &             \\
+Condition 2                                        & 0.878***    & 1           &             &             \\
+Condition 3                                        & 0.851***    & 0.962***    & 1           &             \\
+Condition 4                                        & 0.589***    & 0.784***    & 0.809***    & 1           \\ \midrule
+ \textit{Note.} \textit{* p < .05,}&\textit{** p < .01,}& \textit{*** p < .001}  &   &          \\ \bottomrule
+\end{tabular}
+
+\caption{   Pearson correlation Matrix for left and right ears show high correlation with high significance.}
+\label{table:correlation_all}
+\end{table}
+
+All statistical tests indicate that no differences can be detected. Therefore, it can be concluded that the experimental design did not influence the subjects through fatigue or learning. Furthermore, the pilot study does not provide evidence that audiometry is not possible with the materials and procedures used. The estimated marginal means for left and right, show a difference of about \qty{1}{\dB}, see figure \ref{fig:marginal_means}. As described in chapter \ref{chap:audiometry_reliability}, an uncertainty of up to \qty{+-5}{\dB} is sufficient for a diagnostic test.
+
+
+\begin{figure}[H]
+  \centering
+\begin{subfigure}{0.7\textwidth}
+    \includegraphics[width=\textwidth]{mm_L}
+\end{subfigure}
+
+%\smallskip\hline\smallskip
+
+\begin{subfigure}{0.7\textwidth}
+    \includegraphics[width=\textwidth]{mm_R}
+
+
+\end{subfigure}
+
+  \caption{Estimated marginal means, TOP: Left, Bottom: Right}
+  \label{fig:marginal_means}
+\end{figure}
+
+
+
+
+\newpage

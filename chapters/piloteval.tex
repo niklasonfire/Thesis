@@ -131,11 +131,25 @@ The absolute average deviation from condition 1 can be seen in figure \ref{fig:a
 % weitere auswertung: correlation
 
 
-For the statistical analysis a two-factor repeated measures ANOVA was chosen. The dependent variable is the hearing threshold, frequency and condition are the within-subject factors. The null hypothesis of the ANOVA is that there are no differences between the levels of the factors. For the pilot study, the expectation is that there will be no significant difference in the conditions, but there will be in the frequencies. A precondition for the two-way repeated measures ANOVA to is sphericity of the data, which is tested with a Mauchly-Test [Left ear p=0.71, Right ear p=0.052]. 
+For the statistical analysis a two-factor repeated measures ANOVA was chosen. The dependent variable is the hearing threshold, frequency and condition are the within-subject factors. The null hypothesis of the ANOVA is that there are no differences between the levels of the factors. No between-factors are relevant for this study. The expectation of this study, is that there will be no significant difference in the conditions, but there will be in the frequencies.  A precondition for the two-way repeated measures ANOVA to is sphericity of the data, which is tested with a Mauchly-Test [Left ear p=0.71, Right ear p=0.052], see figure \ref{fig:mauchly}. Since there was no violation of sphericity for the condition, no correction was made for the degrees of freedom.
+
+\begin{figure}[h]
+  \centering
+\begin{subfigure}{0.9\textwidth}
+    \includegraphics[width=\textwidth]{mauchly_L}
+\end{subfigure}
+
+%\smallskip\hline\smallskip
+
+\begin{subfigure}{0.9\textwidth}
+    \includegraphics[width=\textwidth]{mauchly_R}
 
 
+\end{subfigure}
 
-
+  \caption{Mauchly Test for Sphericity. Sphericity for the factor condition is given, in both cases}
+  \label{fig:mauchly}
+\end{figure}
 
 
 
