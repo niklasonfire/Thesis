@@ -39,10 +39,10 @@ A professional Audiometer (Oscilla USB350B) and a headphone measurement fixture 
 
 \subsubsection{Playback System}\label{chap:playback_system}
 
-Two slightly different systems are used for audio playback. Playback system 1  uses high quality circumaural headphones and a USB audio interface to drive them, see figure \ref{fig:hardware_setup} and table \ref{tab:playback_one}. The integrated speakers, driven directly by the HMD, are playback system 2.\\
+Two slightly different systems are used for audio playback. Playback system 1  uses high quality circumaural headphones and a USB audio interface to drive them, see figure \ref{fig:hardware_setup} and table \ref{table:playback_one}. The integrated speakers, driven directly by the HMD, are playback system 2.\\
 
 
-\begin{table}[!ht]
+\begin{table}[H]
     \centering
     \begin{tabular}{@{}lcl@{}}
     \toprule
@@ -52,8 +52,9 @@ Two slightly different systems are used for audio playback. Playback system 1  u
         3 & Focusrite Scarlett 2i2 & USB audio interface \\ \midrule
         4 & Beyerdynamic DT770 & closed circumaural headphones \\ \midrule
     \end{tabular}
-    \label{tab:playback_one}
+
     \caption{Device list of the first proposed system, where audio is played back through external headphones}
+      \label{table:playback_one}
 \end{table}
 
 \image{hardware_setup}{h}{0.7}{Components of playback system 1}
@@ -165,7 +166,7 @@ These values represent the spectral response of the Audiometer, including the no
 It is important, that all gain stages which are in the signal path, have to be the same, whenever the system is used. In the case of this calibration the input gain of the miniDSP EARS was set to the standard setting (\qty{-12}{\dB}) and the calibration files, provided by the manufacturer, were used. On the output side, the Microsoft Windows output level was set to \qty{50} and the gain level of the Focusrite Scarlett 2i2 was set to about 11 o'clock. The position was marked and can be set exactly by applying the same method as before, only this time not the digital level of the signal is changed but the potentiometer is rotated until the levels match. The output gain, when using the integrated speakers of the Oculus Rift, can only be set in the Windows audio settings and a level of \qty{10} was chosen. The same settings where used later during the pilot evaluation and also the same Audiometer was used as the reference for comparison with the other conditions.\\
 
 
-For the implementation in Unity, the levels for \qty{0}{\dB\of{HL}} can be saved in a text document for each side (left and right ear), where the frequency and the level are separated by tabs and each frequency-level pair is written into a new line, see Appendix \ref{appendix:calibration_file}. The Unity implementation can read this file and compute the stimuli level based on the calibration values. The measurement values have to be adjusted to \qty{0}{\dB\of{HL}}. In this case \qty{30}{\dB} were subtracted, as the level during calibration was \qty{30}{\dB\of{HL}}. With the calibration files, it is possible to use the software with other hardware and it should be independent of the way the calibration was done. 
+For the implementation in Unity, the levels for \qty{0}{\dB\of{HL}} can be saved in a text document for each side (left and right ear), where the frequency and the level are separated by tabs and each frequency-level pair is written into a new line, see Appendix \ref{appendix:calibration_file}. The Unity implementation can read this file and compute the stimuli level based on the calibration values. The measurement values have to be adjusted to \qty{0}{\dB\of{HL}}. In this case \qty{30}{\dB} were subtracted, as the level during calibration was \qty{30}{\dB\of{HL}}. With the calibration files, it is possible to use the software with other hardware and it should be independent of the way the calibration was done.
 
 
 
