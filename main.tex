@@ -17,9 +17,15 @@
 \input{chapters/titlepage_en}
 \newpage
 
-%\renewcommand{\abstractname}{Abstract}
+
 \begin{abstract}
 \input{chapters/abstract}
+\newpage
+\end{abstract}
+\renewcommand{\abstractname}{Abstrakt}
+
+\begin{abstract}
+  \input{chapters/abstrakt}
 \end{abstract}
 
 \newpage
@@ -96,7 +102,8 @@ This chapter describes the used hard- and software, its electroacoustic calibrat
 
 
 %Section about the pilot evaluation
-\newpage
+\clearpage
+
 \section{Pilot Evaluation}\label{chap:piloteval}
 \input{chapters/piloteval}
 
@@ -136,9 +143,24 @@ This chapter describes the used hard- and software, its electroacoustic calibrat
 \section{Apendix}\label{appendix:calibration_file}
 Example Calibration File
 \image{sample_calibration_file}{h}{0.7}{Example of a calibration file, each frequency on a new line with tab separated level.}
+\clearpage
+
 \section{Apendix}\label{appendix:headphone_fit}
 \image{fit_alex1}{H}{0.7}{Headphones after fitting on participants ear.}
 \image{fit_alex2}{H}{0.7}{Headphones after fitting on participants ear.}
+\clearpage
+
+\section{Apendix}\label{appendix:osci_cali}
+\image{osci_cali}{H}{0.7}{Measurement of levels produced by Oscilla USB350B at \qty{30}{\dB\of{HL}}}
+
+
+\section{Apendix}\label{appendix:unity_view}
+\image{unity_scene}{H}{0.9}{View of the Unity Editor, showing the loaded GameObjects (Top Left), the AudioMixer (Bottom Left) and the place, where the calibration files can be dropped.}
+
+
+
+
+
 
 
 
