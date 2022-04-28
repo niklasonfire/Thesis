@@ -1,13 +1,13 @@
 % !TEX root = ../main.tex
 
-Part of the project is a pilot evaluation, to ensure that the proposed system works as expected. The pilot study was designed as a repeated measurement, as every participant had to conduct four tests in different conditions. The hypothesis is, that no significant difference can be found between the reference (professional Audiometer) and the proposed system. Not only, the HMD with Focusrite Scarlett 2i2 interface and Beyerdynamic DT770 headphones where tested, but also only the headphones with interface and even the HMD with integrated speakers.
+Part of the project is a pilot evaluation, to ensure that the proposed system works as expected. The pilot study was designed as a repeated measurement, as every participant had to conduct four tests in different conditions. The hypothesis is, that no significant difference can be found between the reference (professional Audiometer) and the proposed system. Not only, was the HMD with Focusrite Scarlett 2i2 interface and Beyerdynamic DT770 headphones tested, but also only the headphones with the interface and even the HMD with integrated speakers.
 
 
 \subsection{Study Design}\label{chap:study_design}
 
-The question to answer is, if there are any differences between an automated audiometry conducted with a professional Audiometer and an automated audiometry in a VR environment with consumer grade equipment. If the modified calibration process and software implementation were done correct, no significant differences should be noticeable and the deviations between conditions should not exceed the usual intra-rater differences.
+The question to answer is if there are any differences between automated audiometry conducted with a professional Audiometer and automated audiometry in a VR environment with consumer-grade equipment. If the modified calibration process and software implementation were done correctly, no significant differences should be noticeable and the deviations between conditions should not exceed the usual intra-rater differences.
 
-The evaluation will be conducted as a pilot study. The Cambridge Dictionary of Statistics defines a pilot study as "a small scale investigation carried out before the main study primarily to gain information and to identify problems relevant to the study proper" \cite{everittCambridgeDictionaryStatistics}. The results of the pilot evaluation should be informative and focus on the feasibility of the project proposal. Although, the necessary sample size usually depends on different factors like study design or the field of study, a sample size calculation is generally not required \cite{thabaneTutorialPilotStudies2010}. Different sources name 10 to 40 samples as a rule of thumb \cite{whiteheadEstimatingSampleSize2016}. Ultimately the sample size should be sufficient for a statistical statement.
+The evaluation will be conducted as a pilot study. The Cambridge Dictionary of Statistics defines a pilot study as "a small scale investigation carried out before the main study primarily to gain information and to identify problems relevant to the study proper" \cite{everittCambridgeDictionaryStatistics}. The results of the pilot evaluation should be informative and focus on the feasibility of the project proposal. Although the necessary sample size usually depends on different factors like study design or the field of study, a sample size calculation is generally not required \cite{thabaneTutorialPilotStudies2010}. Different sources name 10 to 40 samples as a rule of thumb \cite{whiteheadEstimatingSampleSize2016}. Ultimately the sample size should be sufficient for a statistical statement.
 
 
 
@@ -27,14 +27,7 @@ A total of eleven people (4 female, 7 male) participated in the pilot evaluation
 % Welche Daten wurden generiert und wie wurden diese ausgewertet.
 
 
-Four test conditions were defined that each participant had to complete, see table \ref{enum:testconditions}. The first condition was used as a comparison for the other conditions. Here an audiometry was done with a professional audiometer, as it would be done by at a occupational investigation. Condition 2 is an audiometry made with the full Playback System 1. This means that the participant wore the HMD and was in VR, the acoustic stimuli were presented via the audio interface and the external headphones and the response was given by means of the VR controller. This is the playback setup planned at the beginning of the project. In order to exclude the possibility that the participants' performance was influenced by the virtual environment or lack of experience with it, condition 3 was included in the pilot study. Here, audiometry was performed with the same hardware setup as in condition 2, except that the HMD was not worn. The response was given via the same controller and the stimuli were played back via the same signal chain. In the last condition, audiometry was performed using the HMD's built-in headphones. Here, the participant was again in the virtual environment and the response was also given with the VR controller. On the one hand, it can be shown that the calibration process can also be applied to other playback devices and, on the other hand, whether lower-quality playback devices are also suitable for performing the audiometry adequately. Each participant completed the conditions in random order to counteract the effects of fatigue or learning.
-
-
-This was ensured by a custom Python application that uses an Excel table as a database and generates an ID for each participant, querying age, gender and information about known hearing impairments. Afterwards, the order of the conditions randomised. While the software of the Audiometer exports the results as an XML file, the Unity application exports the results of each audiometry as a plain text file. Results of each condition, were collected in the same Excel table, the Python application saves the participant information in.
-
-As described in chapter \ref{chap:audiometry_reliability}, the result of an audiometry can strongly depend on the ambient noise. For this reason, the pilot study was conducted in the anechoic room of the TH Köln. There it is ensured that inter-condition differences are not due to ambient noise. Another advantage is that possible noise from the PC is less prominent. This was further prevented by soundproofing the PC. Ideally, the PC would be outside the anechoic room, but this is not possible due to the tethered HMD.
-
-The audiometry in each condition included seven frequencies (\qtylist[list-units=single]{250;500;1000;2000;4000;6000;8000}{\Hz}), each participant was presented at the beginning with a stimulus at \qty{1000}{\Hz} at sufficient volume and could experience the behaviour when the reaction button was pressed. In addition, an informative interview was conducted before the start, asking about the experience with audiometry and with virtual environments. The test procedure was then explained and it was pointed out that there were no right or wrong answer options. There was the opportunity to take short breaks between each test condition. With the help of each participant, great care was taken, that the headphones have a good fit on the head. The supervisor puts the headphones on the participants head and checks that no part of the pinna is touching. The participant can then move the headphones horizontally and vertically to ensure that they are as centred as possible. Images of the fit are attached in Appendix \ref{appendix:headphone_fit}. A run-through of the experiment, including preliminary interview and test run, took about one hour per participant.
+Four test conditions were defined that each participant had to complete, see Table \ref{table:conditions}. The first condition was used as a control for the other conditions. Here, the audiometry was carried out with a professional audiometer, as would be the case in an occupational examination. Condition 2 is the audiometry made with the full Playback System 1. This means that the participant wore the HMD and was in VR, the acoustic stimuli were presented via the audio interface and the external headphones and the response was given using the VR controller. This is the playback setup planned at the beginning of the project. To exclude the possibility that the participants' performance was influenced by the virtual environment or lack of experience with it, condition 3 was included in the pilot study. Here, audiometry was performed with the same hardware setup as in condition 2, except that the HMD was not worn. The response was given via the same controller and the stimuli were played back via the same signal path as in condition 2. In the last condition, audiometry was performed using the HMD's built-in headphones. Here, the participant was again in the virtual environment and the response was also given with the VR controller. On the one hand, it can be shown that the calibration process can also be applied to other playback devices and, on the other hand, whether lower-quality playback devices are also suitable for performing the audiometry adequately, from which a final implementation would benefit. Each participant completed the conditions in random order to counteract the effects of fatigue or learning.
 
 
 \begin{table}[]
@@ -54,6 +47,14 @@ Condition & Setup                                                \\ \midrule
 \end{table}
 
 
+This was ensured by a custom Python application that uses an Excel table as a database and generates an ID for each participant, querying age, gender and information about known hearing impairments. Afterwards, the order, in which the conditions had to be tested, was randomised. While the software of the Audiometer exports the results as an XML file, the Unity application exports the results of each audiometry as a plain text file. Results of each condition were collected in the same Excel table, in which the Python application saves the participant information.\\
+
+As described in chapter \ref{chap:audiometry_reliability}, the result of an audiometry can strongly depend on the ambient noise. For this reason, the pilot study was conducted in the anechoic room of the TH Köln. There it is ensured that inter-condition differences are not due to ambient noise. Another advantage is that possible noise from the PC is less prominent. This was further prevented by soundproofing the PC. Ideally, the PC would be outside the anechoic room, but this is not possible due to the tethered HMD.\\
+
+The audiometry in each condition included seven frequencies (\qtylist[list-units=single]{250;500;1000;2000;4000;6000;8000}{\Hz}). At the beginning, each participant was presented with a stimulus at \qty{1000}{\Hz} with sufficient volume and could experience the behaviour when pressing the response button. In addition, an informative interview was conducted before the start, asking about the experience with audiometry and with virtual environments. The test procedure was then explained and it was pointed out that there were no right or wrong answer options. There was the opportunity to take short breaks between each test condition. With the help of each participant, great care was taken, that the headphones have a good fit on the head. The supervisor puts the headphones on the participant's head and checks that no part of the pinna is touching. The participant can then move the headphones horizontally and vertically to ensure that they are as centred as possible. Images of the fit are attached in Appendix \ref{appendix:headphone_fit}. A run-through of the experiment, including a preliminary interview and test run, took about one hour per participant.
+
+
+
 \subsection{Data Analysis}\label{chap:data_analysis}
 % alle daten pro teilnehmer gesammelt, excel xml text
 % Audiogramm erstellt aller kondition, für visuelle inspektion
@@ -62,7 +63,7 @@ Condition & Setup                                                \\ \midrule
 % betrachtung der gesamt werte (Abweichung)
 
 
-After a participant had finished, the measured values of the individual conditions were collected and saved in an Excel document. A visual check of the measured values was made by creating an audiogram including all conditions. This is a good way of showing how strongly the curves are related or deviate from each other.
+After a participant had finished all four conditions, the measured values of the individual conditions were collected and saved in an Excel document. A visual check of the measured values was made by creating an audiogram including all conditions. This is a good way of showing how strongly the curves are related or deviate from each other.
 
 
 \begin{figure}[h]
@@ -85,7 +86,7 @@ After a participant had finished, the measured values of the individual conditio
   \label{fig:audiograms02}
 \end{figure}
 
-In figure \ref{fig:audiograms02} the measurement results of two participants are shown. The upper part shows a curve of HLs with no obvious dips or notches, the deviations between the conditions are between 5 and 10 \unit{\Hz}. Noticeable is the frequency \qty{6000}{\Hz}, here the reference condition 1 is clearly below those of the proposed system. This deviation is also noticeable when looking at the entire measured values and was already discussed in chapter \ref{chap:calibration_discussion} at its origin. In the lower part of figure \ref{fig:audiograms02} one can see the audiograms of another participant. Here the general hearing level is higher and especially in the frequencies \qtyrange{4000}{8000}{\Hz} the participant needs a much higher stimuli level to reach hearing threshold. In this example, it is easy to see that the entire system represents the participant's general hearing behaviour well. Positive and negative trends are reliably represented. Here too, however, the deviation is found at \qty{6000}{\Hz}. If the participant has a pronounced hearing curve, this can be seen in a correlation close to 1. However,  for relatively smooth hearing curves, correlation is not significant, thus this value has no meaning here, see table \ref{table:corr_example}.
+In Figure  \ref{fig:audiograms02} the measurement results of two participants are shown. The upper part shows a curve of HLs with no obvious dips or notches, the deviations between the conditions are between 5 and 10 \unit{\Hz}. Noticeable is the frequency \qty{6000}{\Hz}, here the reference condition 1 is clearly below those of the proposed system. This deviation is also noticeable when looking at the entire measured values and was already discussed in chapter \ref{chap:calibration_discussion} at its origin. In the lower part of Figure  \ref{fig:audiograms02}, one can see the audiograms of another participant. Here the general hearing level is higher and especially in the frequencies \qtyrange{4000}{8000}{\Hz} the participant needs a much higher stimuli level to reach the hearing threshold. In this example, it is easy to see that the entire system represents the participant's general hearing behaviour well. Positive and negative trends are reliably represented. Here too, however, the deviation is found at \qty{6000}{\Hz}. If the participant has a pronounced hearing curve, this can be seen in a correlation close to 1. However,  for relatively smooth hearing curves, correlation is not significant, thus this value has no meaning here, see Table \ref{table:corr_example}.
 
 \begin{table}[h]
 \centering
@@ -94,13 +95,13 @@ In figure \ref{fig:audiograms02} the measurement results of two participants are
 \toprule
 Conditions &      & 0-1     & 0-2     & 0-3     \\ \midrule
 
-  &      &   \textbf{ Participant 0 }         &         \\
-             & Correlation & -0.59   & -0.48   & -0.31   \\
-             & Significance & 0.15    & 0.27    & 0.49    \\\midrule
- &      &     \textbf{ Participant 1 }   &         &         \\
+\textbf{ Participant 0 }  &      &            &         \\
+  Correlation   &  & -0.59   & -0.48   & -0.31   \\
+  Significance &  & 0.15    & 0.27    & 0.49    \\\midrule
+\textbf{ Participant 1 } &      &        &         &         \\
 
-             & Correlation & 0.98    & 0.97    & 0.97    \\
-             & Significance & <0.001 & <0.001 & <0.001 \\ \bottomrule
+    Correlation&  & 0.98    & 0.97    & 0.97    \\
+    Significance &  & <0.001 & <0.001 & <0.001 \\ \bottomrule
 \end{tabular}
 
 \caption{Correlation of conditions \numrange{1}{3} against condition 0. Exemplary for two participants. Significance is high, when the auditory level is not flat.}
@@ -108,7 +109,7 @@ Conditions &      & 0-1     & 0-2     & 0-3     \\ \midrule
 \end{table}
 
 
-The absolute average deviation from condition 1 can be seen in figure \ref{fig:abs_deviation}. For this, the absolute mean value was formed over the difference of the conditions \numrange{2}{4} from condition 1. Here it becomes clear that the differences between the conditions are relatively small on average and below the accepted inter-rater differences, except for \qty{6}{\kilo\Hz}. Note that in one condition only steps of \qty{5}{\dB} are possible, thus a difference of \qty{5}{\dB} can be seen, as difference of one HL.
+The absolute average deviation from condition 1, calculated over all participants, can be seen in Figure  \ref{fig:abs_deviation}. For this, the absolute mean value was formed over the difference of conditions \numrange{2}{4} from condition 1. Here it becomes clear that the differences between the conditions are relatively small on average and below the accepted inter-rater differences, except for \qty{6}{\kilo\Hz}. Note that in one condition only steps of \qty{5}{\dB} are possible, thus a difference of \qty{5}{\dB} can be seen, as the difference of one HL.
 
 
 \image{abs_deviation}{H}{.7}{Absolute mean differences of conditions \numrange{2}{4} from condition 1.}
@@ -131,7 +132,7 @@ The absolute average deviation from condition 1 can be seen in figure \ref{fig:a
 % weitere auswertung: correlation
 
 
-For the statistical analysis a two-factor repeated measures ANOVA was chosen. The dependent variable is the hearing threshold, frequency and condition are the within-subject factors. The null hypothesis of the ANOVA is that there are no differences between the levels of the factors. No between-factors are relevant for this study. The expectation of this study, is that there will be no significant difference in the conditions, but there will be in the frequencies.  A precondition for the two-way repeated measures ANOVA to is sphericity of the data, which is tested with a Mauchly-Test [Left ear p=0.71, Right ear p=0.052], see figure \ref{fig:mauchly}. Since there was no violation of sphericity for the condition, no correction was made for the degrees of freedom.
+For the statistical analysis, a two-factor repeated measures ANOVA was performed. The dependent variable is the hearing threshold. Frequency and condition are the within-subject factors. The null hypothesis of the ANOVA is that there are no differences between the levels of the within-subject factors. No between-factors are relevant for this study. This study expects that there will be no significant difference in the conditions, but there will be in the frequencies. A precondition for the two-way repeated measures ANOVA is the sphericity of the data, which is tested with a Mauchly-Test [Left ear p=0.71, Right ear p=0.052], see Figure  \ref{fig:mauchly}. Since there was no violation of sphericity for the factor condition, no correction was made for the degrees of freedom.
 
 \begin{figure}[h]
   \centering
